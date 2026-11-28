@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T07:44:05.501Z",
+  "generatedAt": "2026-11-28T19:59:48.115Z",
   "reviews": [
     {
       "id": "784ab344316e5636",
@@ -17,10 +17,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/pt-apresentou-projeto-para-taxar-meis-em-15-enganoso/",
-        "fetchedAt": "2026-11-28T07:43:43.251Z",
+        "fetchedAt": "2026-11-28T19:59:22.543Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "59ba45804cfef5207a056b092b6a6f3d53fd5b88b2ff8d637d0f59952c543725"
+        "rawSha256": "1ad2a6e8b6219124f9b32b7f6cd2b5eaf3d5e590c9aec59f3825cb30028cb124"
       }
     },
     {
@@ -38,10 +38,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/iluminacao-vermelha-palacio-planalto-sebastiao-coelho/",
-        "fetchedAt": "2026-11-28T07:43:50.655Z",
+        "fetchedAt": "2026-11-28T19:59:30.605Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "68ada1995080dde5ace2b6dffba848dcc84cc4f0fcc95a041b204f16472636b3"
+        "rawSha256": "0746ae3972336d298b086936f9a7f13ff59dcc6f467075069ebdd125104446b1"
       }
     },
     {
@@ -59,10 +59,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-em-que-grupo-hostiliza-alexandre-de-moraes-e-antigo/",
-        "fetchedAt": "2026-11-28T07:43:48.441Z",
+        "fetchedAt": "2026-11-28T19:59:27.465Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "256b098a4959de643ab68c6965e54db4b6aa1b7ee0bcb15350d5dd40c73da9d1"
+        "rawSha256": "b0e905763b090eaa1350c49f94f28f6cc0410baf135046bfcf14f6ff44ade981"
       }
     },
     {
@@ -80,10 +80,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-trump-confirmou-fraude-eleicoes/",
-        "fetchedAt": "2026-11-28T07:43:52.901Z",
+        "fetchedAt": "2026-11-28T19:59:33.083Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "89ef8577c5d5e8b03c1a2c1b665a2c3c8643ba6e61bbf1777bc3b9b7987d74e1"
+        "rawSha256": "4a246857420f8ac0a59d4fda24b923962f4192d30c2f53fe45b70c0b6df10cd9"
       }
     },
     {
@@ -122,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imagem-produtores-despejando-leite-enganoso/",
-        "fetchedAt": "2026-11-28T07:43:56.916Z",
+        "fetchedAt": "2026-11-28T19:59:39.903Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "434901689cb8774b913c35e06ca95436499cb973eca65805ce6f9aa495d0007d"
+        "rawSha256": "94382095c0c5133efba5787f620feb505eeed60ae5c175d176b25f4542f46fd7"
       }
     },
     {
@@ -143,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/todo-mundo-tera-contas-bloqueadas-em-novembro-enganoso/",
-        "fetchedAt": "2026-11-28T07:43:54.173Z",
+        "fetchedAt": "2026-11-28T19:59:34.459Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "cf45c4c5d1529fa200d7556d6f218bc05e178c8a80874a1ea83eebd95c66f7b5"
+        "rawSha256": "d3c74487f1a7a603dbe15f5b522b9fc4b585c219e90eeb5dddad6578b118d4c3"
       }
     },
     {
@@ -206,10 +206,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/provas-fraude-eleicao-software-aumentou-votos-de-lula-com-queda-abstencao-falso/",
-        "fetchedAt": "2026-11-28T07:43:57.898Z",
+        "fetchedAt": "2026-11-28T19:59:41.448Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "68c027be82c777b293d4c1c9c3ec060443f023a06f03d39a31422952b165c70e"
+        "rawSha256": "4b85623dbd767a066d1fba5c8b3f1a9c2661d6b5c3b1fd3a5d6fe3cc7b0daf86"
       }
     },
     {
@@ -227,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-bolsonaro-hospital-2025-fora-de-contexto/",
-        "fetchedAt": "2026-11-28T07:43:55.385Z",
+        "fetchedAt": "2026-11-28T19:59:35.983Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "3f3d24e8e6091e67c6404453eb25d219e78b7f55d97dc8135aa9aaf456fa8c9e"
+        "rawSha256": "7550137145ee4843ed6f339da7e4fb536828affb49aeff2e2c36e1a127d39c8f"
       }
     },
     {
@@ -248,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/atendimento-digital-burger-king-nao-foi-motivado-fim-da-escala/",
-        "fetchedAt": "2026-11-28T07:43:56.786Z",
+        "fetchedAt": "2026-11-28T19:59:37.504Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "b48557917b78a6b2fb3120d0c91a699fd4e41ccc45b5202d8b7eaacfe224be84"
+        "rawSha256": "825a4684643732b94ebc6883145ead85ee192be9becf42f58bd9629d3bcec9e1"
       }
     },
     {
@@ -311,10 +311,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-que-mostra-jipinho-chines-de-r-19-mil-nao-foi-feito-em-sao-paulo-e-sim-na-indonesia/",
-        "fetchedAt": "2026-11-28T07:44:01.656Z",
+        "fetchedAt": "2026-11-28T19:59:43.615Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "2fa0b1b3a4c195ae8d1c267114d50a58d1d2ce987f01d3928e72b2efad87839c"
+        "rawSha256": "e0b34ff61c782239730afee7b72510f3e30dc7cc47769d503eceebbc3ee5e9d4"
       }
     },
     {
@@ -374,10 +374,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostrando-descarte-de-melancias-e-antigo/",
-        "fetchedAt": "2026-11-28T07:44:03.031Z",
+        "fetchedAt": "2026-11-28T19:59:44.744Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a23618d031ed49f542c048869d742ba83fa742a6f0401955e9a011c5ea71f06b"
+        "rawSha256": "a5e2e2733a332c2c87602c9d575328a6e17c31ab16380cf71e292b6d12d74fcb"
       }
     },
     {
@@ -395,10 +395,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-programa-pe-de-meia-tenha-sido-cancelado-por-falta-de-verba/",
-        "fetchedAt": "2026-11-28T07:44:05.488Z",
+        "fetchedAt": "2026-11-28T19:59:48.101Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "38bad1b60865428faa304bc638d6361e209e33afda1a8f33bfad0dff0022a3a2"
+        "rawSha256": "f3e5c06393001259078076c5dbca58c9c3e2d14907840c3d99d0bb59638749c2"
       }
     },
     {
@@ -416,10 +416,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/jornal-nacional-nao-noticiou-onda-de-boicotes-a-artistas-sertanejos-no-nordeste/",
-        "fetchedAt": "2026-11-28T07:44:04.305Z",
+        "fetchedAt": "2026-11-28T19:59:46.660Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "0ac71dbf78f55c6f59ab314c0b98d8b88075b88f6465ffe919c6e1e07612aa73"
+        "rawSha256": "0c7d5a44de65a14bd061adb3852d9d3c9eab6f2118ae939d291d8814891e7601"
       }
     },
     {
