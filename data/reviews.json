@@ -1,7 +1,217 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:12:38.664Z",
+  "generatedAt": "2026-12-01T01:57:18.661Z",
   "reviews": [
+    {
+      "id": "0838dda8e7ccb687",
+      "checkerId": "estadao-verifica",
+      "claimText": "Luiz Carlos Trabuco se tornou réu por suposto crime de corrupção",
+      "claimant": "Postagens em redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/postagem-omite-que-acao-penal-contra-trabuco-foi-arquivada-por-falta-de-provas/",
+      "headline": "Postagem omite que ação penal contra Trabuco foi arquivada por falta de provas",
+      "textualRating": "Fora de contexto",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/postagem-omite-que-acao-penal-contra-trabuco-foi-arquivada-por-falta-de-provas/",
+        "fetchedAt": "2026-12-01T01:56:55.397Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "12466e29541ae4e9d76d2c1c63100c87660942725241ae4250bdb461bcb362b6"
+      }
+    },
+    {
+      "id": "1168b9de8990b0a1",
+      "checkerId": "estadao-verifica",
+      "claimText": "Escala 5x2 já dando resultado no Atacadão",
+      "claimant": "Boato de redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/autoatendimento-atacadao-nao-tem-relacao-6x1/",
+      "headline": "Autoatendimento no Atacadão existe desde 2018 e não tem relação com fim da escala 6x1",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/autoatendimento-atacadao-nao-tem-relacao-6x1/",
+        "fetchedAt": "2026-12-01T01:57:03.393Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "0a2eaa056d8ea11f7e0523f3d5835a4b3dbb0b6243f7f3a5e7aad559ba289205"
+      }
+    },
+    {
+      "id": "1271dcd4cf2b81bf",
+      "checkerId": "estadao-verifica",
+      "claimText": "preço do peru aumento após a eleiçao",
+      "claimant": "Portal Eder Fritsch",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/preco-peru-sadia-nao-aumentou-apos-eleicao/",
+      "headline": "Postagem que atribui preço do peru a resultado da eleição presidencial usa vídeo de 2025",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/preco-peru-sadia-nao-aumentou-apos-eleicao/",
+        "fetchedAt": "2026-12-01T01:57:06.710Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "b22b0e3155015f4da3507431fdf26725e51afd24543282303566577d204180cd"
+      }
+    },
+    {
+      "id": "2ddbe7b956bf9881",
+      "checkerId": "estadao-verifica",
+      "claimText": "Navio cargueiro acaba de chegar ao Brasil com 750 mil caixas inteligentes para supermercados, o que irá causar a demissão de 2 milhões de funcionários após fim da escala 6x1",
+      "claimant": "Boato nas redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/navio-com-750-mil-caixas-inteligentes-para-supermercados-acaba-de-chegar-ao-brasil-falso/",
+      "headline": "Não há registro de chegada ao Brasil de 750 mil caixas inteligentes para supermercados",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/navio-com-750-mil-caixas-inteligentes-para-supermercados-acaba-de-chegar-ao-brasil-falso/",
+        "fetchedAt": "2026-12-01T01:56:56.347Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "c05f2d7930a8309c7686cb3c6c76da51b40e1da33adf33baaab63eb8e3ec6f17"
+      }
+    },
+    {
+      "id": "55be8c676c93bc29",
+      "checkerId": "estadao-verifica",
+      "claimText": "Carne de pombo cada vez mais comum na Argentina",
+      "claimant": "Boatos de redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/argentina-comum-carne-pombo-enganoso/",
+      "headline": "Vídeo de homem pegando pombos com rede foi gravado no México, e não na Argentina",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/argentina-comum-carne-pombo-enganoso/",
+        "fetchedAt": "2026-12-01T01:56:59.227Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "4c349f0240713c9541974e36010a5e899244261319514da5d634f0326ee288a1"
+      }
+    },
+    {
+      "id": "69eed421ad8a045f",
+      "checkerId": "estadao-verifica",
+      "claimText": "117 CANDIDATOS TERIAM REFEITO EXAME MÉDICO SOB SUSPEITA DE FRAUDE COM IA, E NENHUM TERIA CONSEGUIDO PASSAR",
+      "claimant": "Boatos de redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/medicos-ia-prova-argentina/",
+      "headline": "Caso de irregularidades em prova  de Medicina ocorreu na Argentina, não no Brasil",
+      "textualRating": "Fora de contexto",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/medicos-ia-prova-argentina/",
+        "fetchedAt": "2026-12-01T01:56:57.359Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "96f2c31c67534e40f4aa07523739a7c55024b4fda01383e04f8de46a2d2253ca"
+      }
+    },
+    {
+      "id": "9727eb9caac9f49e",
+      "checkerId": "estadao-verifica",
+      "claimText": "Um mesmo título eleitoral aparece associado à atuação de mesários em municípios distantes.",
+      "claimant": "Boato nas redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/erros-de-digitacao-explicam-registro-de-mesmo-titulo-de-eleitor-de-mesarios-em-cidades-distantes/",
+      "headline": "Erros de digitação explicam registro de mesmo título de eleitor de mesários em cidades distantes",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/erros-de-digitacao-explicam-registro-de-mesmo-titulo-de-eleitor-de-mesarios-em-cidades-distantes/",
+        "fetchedAt": "2026-12-01T01:57:00.228Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "d0f459f89404224494c26f109e831a8ba4340ccfa23e65b11cea2cebdc31d621"
+      }
+    },
+    {
+      "id": "ca5d97fbc32d838e",
+      "checkerId": "estadao-verifica",
+      "claimText": "Documento daUSAID mostrando que Jair Bolsonaro autorizou a transição de governo em 2022 quebra a narrativa de golpe.",
+      "claimant": "Boatos em redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-documento-usaid-transicao-governo-inocenta-bolsonaro-golpe/",
+      "headline": "Documento da USAID não inocenta Bolsonaro; autorização para transição já era conhecida",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-documento-usaid-transicao-governo-inocenta-bolsonaro-golpe/",
+        "fetchedAt": "2026-12-01T01:57:03.589Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "eb938f9d69924464b073afad4c756e57e70da546d524aa9a863ca8b9b690b6f1"
+      }
+    },
+    {
+      "id": "cee999f966e410df",
+      "checkerId": "estadao-verifica",
+      "claimText": "Carro elétrico chinês será vendido no Brasil por R$ 9,9 mil",
+      "claimant": "Michelle Souza Tudella",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/falso-carro-eletrico-chines-99-mil-reais/",
+      "headline": "Carro anunciado por R$ 9 mil nas redes não é vendido no Brasil e deve chegar com preço muito maior",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-carro-eletrico-chines-99-mil-reais/",
+        "fetchedAt": "2026-12-01T01:56:58.217Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "c5d99f955430ab2a03a21afe2c6ad6bdcb5762f685b8ca4513620fbf5a5b26a3"
+      }
+    },
+    {
+      "id": "d1ab7f5cdbfc31e1",
+      "checkerId": "estadao-verifica",
+      "claimText": "Vídeo mostra protesto após o governo federal cortar mais de 50 mil auxílios no Nordeste",
+      "claimant": "Boatos de redes sociais",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula/",
+      "headline": "Vídeo mostra cobrança por auxílio em Pernambuco, não manifestação contra Lula",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula/",
+        "fetchedAt": "2026-12-01T01:57:01.432Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "52d90c42b355c913c424a2aa5ceb96e4d1696570753baf6f8e1772e61da23215"
+      }
+    },
     {
       "id": "784ab344316e5636",
       "checkerId": "estadao-verifica",
@@ -17,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/pt-apresentou-projeto-para-taxar-meis-em-15-enganoso/",
-        "fetchedAt": "2026-11-30T08:12:17.403Z",
+        "fetchedAt": "2026-12-01T01:57:12.939Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "929930c1f358f3130801191c016941e5461949797f6a3ab2e762f49ff5017b36"
+        "rawSha256": "498242d7dcf312d28dede5c4ac923200be79f3a88dbbbf8277f1a0fb2a891805"
       }
     },
     {
@@ -38,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/iluminacao-vermelha-palacio-planalto-sebastiao-coelho/",
-        "fetchedAt": "2026-11-30T08:12:14.695Z",
+        "fetchedAt": "2026-12-01T01:57:08.208Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "61425d798c23ef7a24159e344312331a22fdd511563d712caf4c9cbcd052356a"
+        "rawSha256": "eb13c02433370a494d9b3f89f1f462216e573e46045d99b31064079ee51b8be6"
       }
     },
     {
@@ -59,10 +269,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-em-que-grupo-hostiliza-alexandre-de-moraes-e-antigo/",
-        "fetchedAt": "2026-11-30T08:12:20.297Z",
+        "fetchedAt": "2026-12-01T01:57:16.995Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "fbad48c93bf2decdd8a8bfa6756982dc7df0c561c52de637734823a42f04d828"
+        "rawSha256": "ec1eae706a5a39e36e60d3202dfa3bdf8f619656eb67d7751b9f6fda13d70c13"
       }
     },
     {
