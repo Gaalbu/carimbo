@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T01:57:18.661Z",
+  "generatedAt": "2026-12-02T02:17:38.637Z",
   "reviews": [
     {
       "id": "0838dda8e7ccb687",
@@ -17,10 +17,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/postagem-omite-que-acao-penal-contra-trabuco-foi-arquivada-por-falta-de-provas/",
-        "fetchedAt": "2026-12-01T01:56:55.397Z",
+        "fetchedAt": "2026-12-02T02:17:20.669Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "12466e29541ae4e9d76d2c1c63100c87660942725241ae4250bdb461bcb362b6"
+        "rawSha256": "e66c5ae75fdb617703588776b0d895760018fb4e98fdece08d83151a144a73e8"
       }
     },
     {
@@ -38,10 +38,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/autoatendimento-atacadao-nao-tem-relacao-6x1/",
-        "fetchedAt": "2026-12-01T01:57:03.393Z",
+        "fetchedAt": "2026-12-02T02:17:27.560Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "0a2eaa056d8ea11f7e0523f3d5835a4b3dbb0b6243f7f3a5e7aad559ba289205"
+        "rawSha256": "3dcc46b4e1cb843bd669e2defaaff4a9914acfc26068ab25b25c7ff17095b9e4"
       }
     },
     {
@@ -59,10 +59,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/preco-peru-sadia-nao-aumentou-apos-eleicao/",
-        "fetchedAt": "2026-12-01T01:57:06.710Z",
+        "fetchedAt": "2026-12-02T02:17:19.545Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "b22b0e3155015f4da3507431fdf26725e51afd24543282303566577d204180cd"
+        "rawSha256": "a8a3771bc9bd3b53007c9443e7e8360cfec12e5db29202e995c9d0c21e6ec0f4"
       }
     },
     {
@@ -80,10 +80,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/navio-com-750-mil-caixas-inteligentes-para-supermercados-acaba-de-chegar-ao-brasil-falso/",
-        "fetchedAt": "2026-12-01T01:56:56.347Z",
+        "fetchedAt": "2026-12-02T02:17:21.645Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c05f2d7930a8309c7686cb3c6c76da51b40e1da33adf33baaab63eb8e3ec6f17"
+        "rawSha256": "f119704befda6e0848b5e5c7302a015c58ee98decfe37033951086b128b1ea4e"
       }
     },
     {
@@ -101,10 +101,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/argentina-comum-carne-pombo-enganoso/",
-        "fetchedAt": "2026-12-01T01:56:59.227Z",
+        "fetchedAt": "2026-12-02T02:17:24.689Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "4c349f0240713c9541974e36010a5e899244261319514da5d634f0326ee288a1"
+        "rawSha256": "8d8e1a051cc63cc6a6b07d8db262afa9aaffa3ab743ef72286f38b3aa0ad7929"
       }
     },
     {
@@ -122,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/medicos-ia-prova-argentina/",
-        "fetchedAt": "2026-12-01T01:56:57.359Z",
+        "fetchedAt": "2026-12-02T02:17:22.530Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "96f2c31c67534e40f4aa07523739a7c55024b4fda01383e04f8de46a2d2253ca"
+        "rawSha256": "417971ee57813e01360729d9b174320228371f1e1f0405903ff9c0a8ed9843e7"
       }
     },
     {
@@ -143,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/erros-de-digitacao-explicam-registro-de-mesmo-titulo-de-eleitor-de-mesarios-em-cidades-distantes/",
-        "fetchedAt": "2026-12-01T01:57:00.228Z",
+        "fetchedAt": "2026-12-02T02:17:25.564Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "d0f459f89404224494c26f109e831a8ba4340ccfa23e65b11cea2cebdc31d621"
+        "rawSha256": "6bb1ccaa6ad5b75e9b254ff6ff3a1d38ea1000b27a96d8c028a4ee4679905255"
       }
     },
     {
@@ -164,10 +164,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-documento-usaid-transicao-governo-inocenta-bolsonaro-golpe/",
-        "fetchedAt": "2026-12-01T01:57:03.589Z",
+        "fetchedAt": "2026-12-02T02:17:28.635Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "eb938f9d69924464b073afad4c756e57e70da546d524aa9a863ca8b9b690b6f1"
+        "rawSha256": "cec19a6b1d256d32544cd21ebfc8633a99888ba1b39c04128fdc6601ab4d14b0"
       }
     },
     {
@@ -185,10 +185,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-carro-eletrico-chines-99-mil-reais/",
-        "fetchedAt": "2026-12-01T01:56:58.217Z",
+        "fetchedAt": "2026-12-02T02:17:23.583Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c5d99f955430ab2a03a21afe2c6ad6bdcb5762f685b8ca4513620fbf5a5b26a3"
+        "rawSha256": "808eef041f35df49bb7e1e7ff9eb6e92029fbfa6f13d5d7967d7a4e4ccf2436e"
       }
     },
     {
@@ -206,10 +206,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula/",
-        "fetchedAt": "2026-12-01T01:57:01.432Z",
+        "fetchedAt": "2026-12-02T02:17:27.400Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "52d90c42b355c913c424a2aa5ceb96e4d1696570753baf6f8e1772e61da23215"
+        "rawSha256": "539700c13ea77378277d78baee84ad125c554b1eee4c63e64872b7d7c98a0258"
       }
     },
     {
@@ -227,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/pt-apresentou-projeto-para-taxar-meis-em-15-enganoso/",
-        "fetchedAt": "2026-12-01T01:57:12.939Z",
+        "fetchedAt": "2026-12-02T02:17:33.557Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "498242d7dcf312d28dede5c4ac923200be79f3a88dbbbf8277f1a0fb2a891805"
+        "rawSha256": "78f42714593445ac280e1d72d55c38542dfbd4ca4bbac99ae713dd2c5ec77211"
       }
     },
     {
@@ -248,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/iluminacao-vermelha-palacio-planalto-sebastiao-coelho/",
-        "fetchedAt": "2026-12-01T01:57:08.208Z",
+        "fetchedAt": "2026-12-02T02:17:30.581Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "eb13c02433370a494d9b3f89f1f462216e573e46045d99b31064079ee51b8be6"
+        "rawSha256": "020749e3922724d15a12c08bc61989caa317aba86672748fa52b04ae81feaaa6"
       }
     },
     {
@@ -269,10 +269,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-em-que-grupo-hostiliza-alexandre-de-moraes-e-antigo/",
-        "fetchedAt": "2026-12-01T01:57:16.995Z",
+        "fetchedAt": "2026-12-02T02:17:36.640Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ec1eae706a5a39e36e60d3202dfa3bdf8f619656eb67d7751b9f6fda13d70c13"
+        "rawSha256": "d841b93238febd5635196a3272b1ea984966786d60fd8291c997b8b2ffacc1cc"
       }
     },
     {
