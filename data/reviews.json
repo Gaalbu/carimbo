@@ -1,7 +1,154 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:17:38.637Z",
+  "generatedAt": "2026-12-03T07:09:53.085Z",
   "reviews": [
+    {
+      "id": "173a2ce449e0a8af",
+      "checkerId": "estadao-verifica",
+      "claimText": "Mulher chora ao descobrir que seu nome foi ALTERADO em documentos oficiais no Afeganistão",
+      "claimant": "Boato de redes sociais",
+      "claimDate": "2026-12-02",
+      "reviewDate": "2026-12-02",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/falso-video-mostre-afega-chorando-nome-alterado/",
+      "headline": "É falso que vídeo mostre mulher chorando ao descobrir que seu nome foi alterado no Afeganistão",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-video-mostre-afega-chorando-nome-alterado/",
+        "fetchedAt": "2026-12-03T07:09:52.032Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "f0c1062dba1bc8086d0528e8e7066ee90573b2f75a18fcf4f7222d20a65eaa67"
+      }
+    },
+    {
+      "id": "47386374661568ae",
+      "checkerId": "estadao-verifica",
+      "claimText": "Polícia Federal não citou presença de Moraes na festa de Vorcaro em Londres",
+      "claimant": "Facebook",
+      "claimDate": "2026-12-02",
+      "reviewDate": "2026-12-02",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-policia-federal-tenha-omitido-nome-de-moraes-de-festa-financiada-por-vorcaro-em-londres/",
+      "headline": "É falso que Polícia Federal tenha omitido presença de Moraes em evento de Vorcaro em Londres",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-policia-federal-tenha-omitido-nome-de-moraes-de-festa-financiada-por-vorcaro-em-londres/",
+        "fetchedAt": "2026-12-03T07:09:53.073Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "b02c1c77deaa3a832353bfe434e8efea705205828fe269e732c1f78d70f92484"
+      }
+    },
+    {
+      "id": "83d32e25dbfe69be",
+      "checkerId": "aos-fatos",
+      "claimText": "Escala 5x2 no Atacadão já deu resultado: chegou o autoatendimento",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-02",
+      "reviewDate": "2026-12-02",
+      "reviewUrl": "https://www.aosfatos.org/noticias/atacadao-instalou-terminais-de-autoatendimento-em-2018-nao-apos-o-fim-da-escala-6x1/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/atacadao-instalou-terminais-de-autoatendimento-em-2018-nao-apos-o-fim-da-escala-6x1/",
+        "fetchedAt": "2026-12-03T07:09:30.380Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "29a3339104b37cee868df7b8c1edf144d77b3df97a9e0480d1cca6db01cddb74"
+      }
+    },
+    {
+      "id": "9d008f941ee2a2f0",
+      "checkerId": "aos-fatos",
+      "claimText": "Palácio do Planalto foi iluminado de vermelho por causa do PT",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-02",
+      "reviewDate": "2026-12-02",
+      "reviewUrl": "https://www.aosfatos.org/noticias/posts-enganam-ao-insinuar-que-planalto-foi-iluminado-de-vermelho-em-alusao-ao-pt/",
+      "headline": null,
+      "textualRating": "não_é_bem_assim",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/posts-enganam-ao-insinuar-que-planalto-foi-iluminado-de-vermelho-em-alusao-ao-pt/",
+        "fetchedAt": "2026-12-03T07:09:31.530Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "ef6f61b701090c3028946ad4fc4024ac349173f39db1e92ccc47310b601343c3"
+      }
+    },
+    {
+      "id": "dfcf93f34d421085",
+      "checkerId": "estadao-verifica",
+      "claimText": "Túmulo com o nome iniciado com 'L' e o sobrenome 'Inácio da Silva' seria de Lula e o presidente teria sido substituído por um sósia.",
+      "claimant": "Boatos em redes sociais.",
+      "claimDate": "2026-12-02",
+      "reviewDate": "2026-12-02",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula/",
+      "headline": "Lápide registrada em vídeo que mostra o sobrenome ‘Inácio da Silva’ é de uma mulher, não de Lula",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-lapide-mostra-tumulo-lula/",
+        "fetchedAt": "2026-12-03T07:09:49.784Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "1a1e453fe6dbc82f4c568e7bc3a607093be4443ba806aea9090bcbcaea0b8ff0"
+      }
+    },
+    {
+      "id": "1847f0d05209d345",
+      "checkerId": "aos-fatos",
+      "claimText": "Congresso aprova corte de R$ 488 milhões para as universidades federais em 2027",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-01",
+      "reviewDate": "2026-12-01",
+      "reviewUrl": "https://www.aosfatos.org/noticias/congresso-corte-orcamento-universidades/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/congresso-corte-orcamento-universidades/",
+        "fetchedAt": "2026-12-03T07:09:33.531Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "7404fb9d07aaa548f39ed4fcfbf9f43269bde16eda3b10d3f9738932ac05325a"
+      }
+    },
+    {
+      "id": "69db06e09269099a",
+      "checkerId": "aos-fatos",
+      "claimText": "URGENTE. Mudança do governo na aposentadoria causa revolta",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-01",
+      "reviewDate": "2026-12-01",
+      "reviewUrl": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/",
+        "fetchedAt": "2026-12-03T07:09:32.656Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "a2e2f744a470c8460cdf2ffaeb077dac764399a22bec92166f0003e1d6d76b01"
+      }
+    },
     {
       "id": "0838dda8e7ccb687",
       "checkerId": "estadao-verifica",
@@ -38,10 +185,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/autoatendimento-atacadao-nao-tem-relacao-6x1/",
-        "fetchedAt": "2026-12-02T02:17:27.560Z",
+        "fetchedAt": "2026-12-03T07:09:47.729Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "3dcc46b4e1cb843bd669e2defaaff4a9914acfc26068ab25b25c7ff17095b9e4"
+        "rawSha256": "1ded3a9d4b2994a36880d1e68a9e264467a7d72ea3b0b6905065cb28158b4893"
       }
     },
     {
@@ -59,10 +206,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/preco-peru-sadia-nao-aumentou-apos-eleicao/",
-        "fetchedAt": "2026-12-02T02:17:19.545Z",
+        "fetchedAt": "2026-12-03T07:09:50.417Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a8a3771bc9bd3b53007c9443e7e8360cfec12e5db29202e995c9d0c21e6ec0f4"
+        "rawSha256": "4440278abf7d1d1d9b1d48e15dbc554710a504d078c5af54e174c53c91359718"
       }
     },
     {
@@ -129,6 +276,27 @@
       }
     },
     {
+      "id": "7f6d7cb56a7472c6",
+      "checkerId": "aos-fatos",
+      "claimText": "Vídeo mostra comemoração nazista após eleição na Espanha",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.aosfatos.org/noticias/comemoracao-nazista-eleicoes-espanholas/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/comemoracao-nazista-eleicoes-espanholas/",
+        "fetchedAt": "2026-12-03T07:09:35.518Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "6e8b98e9da9c8ccc7406b8a920aff790895c068261a69e418abd7cb1f81ccbc5"
+      }
+    },
+    {
       "id": "9727eb9caac9f49e",
       "checkerId": "estadao-verifica",
       "claimText": "Um mesmo título eleitoral aparece associado à atuação de mesários em municípios distantes.",
@@ -147,6 +315,27 @@
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "6bb1ccaa6ad5b75e9b254ff6ff3a1d38ea1000b27a96d8c028a4ee4679905255"
+      }
+    },
+    {
+      "id": "c549d46028b19837",
+      "checkerId": "aos-fatos",
+      "claimText": "Carlos Bolsonaro publica imagens do seu pai comendo uma sopa normalmente e com uma excelente melhora",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-30",
+      "reviewDate": "2026-11-30",
+      "reviewUrl": "https://www.aosfatos.org/noticias/jair-bolsonaro-hospital/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/jair-bolsonaro-hospital/",
+        "fetchedAt": "2026-12-03T07:09:34.521Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "59e76b124d96e689d8e9852d8ed3322131df054657ef79b8bad86b6a5f299bb2"
       }
     },
     {
@@ -206,10 +395,94 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostra-cobranca-por-auxilio-em-pernambuco-nao-manifestacao-contra-lula/",
-        "fetchedAt": "2026-12-02T02:17:27.400Z",
+        "fetchedAt": "2026-12-03T07:09:46.810Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "539700c13ea77378277d78baee84ad125c554b1eee4c63e64872b7d7c98a0258"
+        "rawSha256": "3c3acc04e59c07d734c163e7d82a3825bfc4929ae8b4c0476173d2711d4f6f24"
+      }
+    },
+    {
+      "id": "1571d229915647a5",
+      "checkerId": "aos-fatos",
+      "claimText": "Através de post no X, Trump pede intervenção internacional sobre a eleição no Brasil",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-27",
+      "reviewDate": "2026-11-27",
+      "reviewUrl": "https://www.aosfatos.org/noticias/trump-investigacao-eleicoes-brasileiras/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/trump-investigacao-eleicoes-brasileiras/",
+        "fetchedAt": "2026-12-03T07:09:36.671Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "0ecb809328c960def0ec06a488caa3ff624661647e087500ab6b53631518bd90"
+      }
+    },
+    {
+      "id": "1ac8550e40bb0065",
+      "checkerId": "aos-fatos",
+      "claimText": "Túmulo do Luiz Inácio Lula da Silva",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-27",
+      "reviewDate": "2026-11-27",
+      "reviewUrl": "https://www.aosfatos.org/noticias/tumulo-presidente-lula/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/tumulo-presidente-lula/",
+        "fetchedAt": "2026-12-03T07:09:37.521Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "07dcffc8f82978458b3245ac8568994c3585ba1df772351439bf5946a3ec6c62"
+      }
+    },
+    {
+      "id": "58cf6b31575a94e7",
+      "checkerId": "aos-fatos",
+      "claimText": "Moraes pode ser preso a qualquer momento. A mensagem foi assinada pelo subsecretário para diplomacia pública, ligado ao Departamento de Estado dos Estados Unidos e replicada em português pela Embaixada Americana no Brasil.",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-26",
+      "reviewDate": "2026-11-26",
+      "reviewUrl": "https://www.aosfatos.org/noticias/trump-prender-moraes/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/trump-prender-moraes/",
+        "fetchedAt": "2026-12-03T07:09:38.520Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "60d34c779b61ec8afe845bb0c02e894fc0bb53060252d3c60c4a77c763a9b6c5"
+      }
+    },
+    {
+      "id": "6a5db9b9e2996469",
+      "checkerId": "aos-fatos",
+      "claimText": "STF define que medicamentos fora do SUS não poderão mais ser obtidos via Justiça",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-26",
+      "reviewDate": "2026-11-26",
+      "reviewUrl": "https://www.aosfatos.org/noticias/stf-acoes-judiciais-remedios-SUS/",
+      "headline": null,
+      "textualRating": "não_é_bem_assim",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/stf-acoes-judiciais-remedios-SUS/",
+        "fetchedAt": "2026-12-03T07:09:39.519Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "f94eb74f36f6626c8baa910eabed1aebfbab25b2590542e58f5633897df8ebb2"
       }
     },
     {
@@ -252,6 +525,27 @@
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "020749e3922724d15a12c08bc61989caa317aba86672748fa52b04ae81feaaa6"
+      }
+    },
+    {
+      "id": "c7190a029e3c6bba",
+      "checkerId": "aos-fatos",
+      "claimText": "Foto de Jair Bolsonaro com médicos após internação recente",
+      "claimant": "desinformação",
+      "claimDate": "2026-11-26",
+      "reviewDate": "2026-11-26",
+      "reviewUrl": "https://www.aosfatos.org/noticias/foto-jair-bolsonaro-medicos/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/foto-jair-bolsonaro-medicos/",
+        "fetchedAt": "2026-12-03T07:09:40.524Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "d720233991b7153481edeb25ad33a56f408a6c08b08cee6d04059df8eeb940f4"
       }
     },
     {
@@ -311,7 +605,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/flavio-bolsonaro-impeachment-moraes/",
-        "fetchedAt": "2026-11-27T08:23:29.978Z",
+        "fetchedAt": "2026-12-03T07:09:41.526Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "8e95ffabd3ba7ed970f704bb2f80a757e7feecb1f1a3dd7abecaed34bac423ef"
@@ -332,10 +626,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imagem-produtores-despejando-leite-enganoso/",
-        "fetchedAt": "2026-11-30T08:12:30.605Z",
+        "fetchedAt": "2026-12-03T07:09:43.510Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "bbc10f71cf92f006ba62c964b046417612b3aa0c25457e47fcc3f219f67faa74"
+        "rawSha256": "99d92b3323919359ffbe522fd2cd05adac14b972669f606d23854689ebeb43cf"
       }
     },
     {
@@ -374,7 +668,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/pf-bolsa-familia-bpc/",
-        "fetchedAt": "2026-11-27T08:23:32.972Z",
+        "fetchedAt": "2026-12-03T07:09:44.522Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "0acfd3db0c5d293d5be4e6e7e94ad5ba9bb7a84592bf96bf7815aa52aedbad5a"
@@ -395,7 +689,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/video-descarte-melancias/",
-        "fetchedAt": "2026-11-27T08:23:31.985Z",
+        "fetchedAt": "2026-12-03T07:09:43.544Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "64677b6e08cc5048b8251de80fb1d030d457fd90d0d207d945e8957658ed564b"
@@ -416,10 +710,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/provas-fraude-eleicao-software-aumentou-votos-de-lula-com-queda-abstencao-falso/",
-        "fetchedAt": "2026-11-30T08:12:31.808Z",
+        "fetchedAt": "2026-12-03T07:09:41.406Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c1c84455f1c0aef640629191c1146f64cd85a2072954b28b3f768ee155c22eb3"
+        "rawSha256": "318636f3f5f5963f594976740ff42ae70158ab9013a412e46c1b6d1a32c52cc6"
       }
     },
     {
@@ -437,10 +731,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-bolsonaro-hospital-2025-fora-de-contexto/",
-        "fetchedAt": "2026-11-30T08:12:27.035Z",
+        "fetchedAt": "2026-12-03T07:09:45.334Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "aef8c021f44edd007c7d5a9556d5880b618c9912b59071da7d4a98a8c9be3531"
+        "rawSha256": "6f679305bc9eeff62fb473c48b66b9b8a9d8060d44e1b044876c87ab0c99b0f6"
       }
     },
     {
@@ -458,10 +752,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/atendimento-digital-burger-king-nao-foi-motivado-fim-da-escala/",
-        "fetchedAt": "2026-11-30T08:12:29.228Z",
+        "fetchedAt": "2026-12-03T07:09:40.462Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c7f136149cf4f43a6590a11eef8b841ea30f3bc7da8a3f1bb4b0f0be0e3c486b"
+        "rawSha256": "420e348d1a83108d374bf6a11d90eb61b25837623a49c63ae9328ff13887f47a"
       }
     },
     {
@@ -479,7 +773,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/sorteio-stf-moraes/",
-        "fetchedAt": "2026-11-27T08:23:36.973Z",
+        "fetchedAt": "2026-12-03T07:09:48.520Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "2a34c69a1bd2cbd51db86fc28adcabe1ada50d22400aebe22279b442552c595b"
@@ -500,7 +794,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/petistas-hospital-jair-bolsonaro/",
-        "fetchedAt": "2026-11-27T08:23:33.966Z",
+        "fetchedAt": "2026-12-03T07:09:45.522Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "3ce7d9b6a4806104d4ae63a7808f236afdbb4c547573f52f982c764d4904ad1c"
@@ -542,7 +836,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/escala-6x1-burger-king/",
-        "fetchedAt": "2026-11-27T08:23:34.972Z",
+        "fetchedAt": "2026-12-03T07:09:46.521Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "792f92e6f3970ea3ebbecd418c46693545adadc55ee004c15f4edc85259d20e0"
@@ -563,7 +857,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/tse-urnas-eleicoes-2026/",
-        "fetchedAt": "2026-11-27T08:23:35.969Z",
+        "fetchedAt": "2026-12-03T07:09:47.530Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "3163e97712807bbd0538587b1b1729ded4e58a868fc4ddf9aae653b80fcbcd55"
@@ -584,10 +878,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostrando-descarte-de-melancias-e-antigo/",
-        "fetchedAt": "2026-11-30T08:12:36.136Z",
+        "fetchedAt": "2026-12-03T07:09:39.524Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "b3ae678001906c95845653396c4d13fd1fbf4c2ccbc8a1bb877da233909ac6f6"
+        "rawSha256": "027d6b3bc6780f3ed7e007b1593b2fd8075d5b9e5225c78632e32c08ed23607c"
       }
     },
     {
@@ -605,10 +899,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-programa-pe-de-meia-tenha-sido-cancelado-por-falta-de-verba/",
-        "fetchedAt": "2026-11-30T08:12:38.648Z",
+        "fetchedAt": "2026-12-03T07:09:38.378Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "0b3f0577e757d251271c2e02028c848661d37b74ebac9d30618551d57b0443dd"
+        "rawSha256": "500aa2085add4b96bf1e9dcdd36fe2dbc6b15fbfac1b44e16471b0f3e228cc6d"
       }
     },
     {
@@ -647,7 +941,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/flavio-bolsonaro-vestido-fuga/",
-        "fetchedAt": "2026-11-27T08:23:37.972Z",
+        "fetchedAt": "2026-12-03T07:09:49.522Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "19e8d55e1329575e8cfc633a35a21a0aeb62e38abc038dfe237c5b16ddb2f056"
@@ -1067,10 +1361,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
-        "fetchedAt": "2026-11-25T08:28:07.872Z",
+        "fetchedAt": "2026-12-03T07:09:36.629Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "fdad397f3031341a1897452222c18c1c6ab5e9be6e5a683ab4a2613a56318542"
+        "rawSha256": "3536315ee707a331ca8beb5450c98d3a6556cd72a09571e05252c390cb515861"
       }
     },
     {
@@ -1319,10 +1613,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-votacoes-de-lula-e-flavio-bolsonaro-tenham-sido-trocadas/",
-        "fetchedAt": "2026-11-23T23:51:14.992Z",
+        "fetchedAt": "2026-12-03T07:09:34.692Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "1172449576f4a72f0267d8f10c5c244e0b3fd2db1ce765449677a85f13f1b2a5"
+        "rawSha256": "1544693f21ccd9368ee150202ce69332c283dac5c5eeec544c3ded5ea66ebce6"
       }
     },
     {
@@ -1403,10 +1697,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
-        "fetchedAt": "2026-11-23T07:32:50.846Z",
+        "fetchedAt": "2026-12-03T07:09:34.366Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "367732ac09ed2255d7affc7d2c25b3ac0f6a0555ba5f7b9537756d745e1bd421"
+        "rawSha256": "4bf3f663e6dc5f07ae75bad5cc84478f33be495ad761d19e435e77da60ab6bc2"
       }
     },
     {
@@ -1487,10 +1781,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-de-pessoas-procurando-comida-em-caminhao-de-lixo-em-fortaleza-e-de-2021/",
-        "fetchedAt": "2026-11-18T07:23:49.190Z",
+        "fetchedAt": "2026-12-03T07:09:32.978Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "df6a72c3ce1883b36fb1e6c0ba8e3baa04c7dfa21244369814f1e8a93bb52cfe"
+        "rawSha256": "b732fb5c5973ae4b4d0e03c319756d354cdcc7dd85b59931d8b29d5fe8b53a9e"
       }
     },
     {
@@ -1613,10 +1907,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos/",
-        "fetchedAt": "2026-11-12T15:09:58.290Z",
+        "fetchedAt": "2026-12-03T07:09:31.602Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "273c8e3c91da3c061f2d7f7610ce38b28b94e74a7383b40baa80b6027d70b38a"
+        "rawSha256": "b8fef0b67ae8459c1ca1e76e4a4fe418d0351dbf784b74d0395461055630f085"
       }
     },
     {
