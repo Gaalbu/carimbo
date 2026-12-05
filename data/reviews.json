@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:47:15.543Z",
+  "generatedAt": "2026-12-05T07:40:49.720Z",
   "reviews": [
     {
       "id": "52ba3782584bdac0",
@@ -17,10 +17,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-04T20:46:52.548Z",
+        "fetchedAt": "2026-12-05T07:40:20.365Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "aec8cb2c62b23c2896cb475bfa2822367ad04850fc429152845dcbfde9d44871"
+        "rawSha256": "e54c3b4af1f6e0375e93c68993419020addf3c42b4dc08d141a2dbd53acd9684"
       }
     },
     {
@@ -38,10 +38,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-04T20:46:57.090Z",
+        "fetchedAt": "2026-12-05T07:40:26.197Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "1d9caa43d218d757af16ad4d2d40b25bfe20c74da077a32cdf462f7dc63e2f4a"
+        "rawSha256": "8d3fc65be8ad32ee651a7d2fcc60db4c7e31dfce6c7586ff17efa9be2ccc0e57"
       }
     },
     {
@@ -59,10 +59,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
-        "fetchedAt": "2026-12-04T20:46:51.363Z",
+        "fetchedAt": "2026-12-05T07:40:23.199Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ff8efa82c18e3e5567ab936b4feefaec455911d943f1bdc4243987632c49efc2"
+        "rawSha256": "a4464245e0bbb463cc7249ab7cb17a668eb36221f806de40a6a65749b9b81c0f"
       }
     },
     {
@@ -80,10 +80,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso/",
-        "fetchedAt": "2026-12-04T20:46:53.380Z",
+        "fetchedAt": "2026-12-05T07:40:22.597Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "e706db7439c50e534207fd4f6683fde75a09a1799b82d6591c2fd8bbe6813a4d"
+        "rawSha256": "a91f2627aeb5a1e019dffbccf83c80a699547ca7cc79cfd8f0680eb8f7a6ed5b"
       }
     },
     {
@@ -101,10 +101,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-04T20:46:59.093Z",
+        "fetchedAt": "2026-12-05T07:40:31.408Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "eeda7f3f45b2c906107d128eb08efd423634304d8c84b90c9e84c58053dd9d8b"
+        "rawSha256": "ba76b3866fb07bd2b93e1a0916ba41cefef2e13147d1bd8abc6f855d536aa1ca"
       }
     },
     {
@@ -122,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eua-nao-anunciaram-que-podem-invadir-brasil-a-qualquer-momento-para-combater-narcotraficantes/",
-        "fetchedAt": "2026-12-04T20:46:58.080Z",
+        "fetchedAt": "2026-12-05T07:40:28.377Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "48f1553f9f9296448a940f046093a2f9591bf4b7335b6e7d979eb219e8a913f1"
+        "rawSha256": "0351d63926faeca5e43927305fc63bd993beb33c02868e51e92e95a76bc1bf33"
       }
     },
     {
@@ -143,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
-        "fetchedAt": "2026-12-04T20:46:54.602Z",
+        "fetchedAt": "2026-12-05T07:40:24.051Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "5083e0b3342b4ab093b0d16484cee7eff9ca9716ea7fa2e865b7d7ce400a9a31"
+        "rawSha256": "a8e1e9fbde8469d28f37f0af73cda6350797e6e226735c7cad00eb22ef83157c"
       }
     },
     {
@@ -773,10 +773,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imagem-produtores-despejando-leite-enganoso/",
-        "fetchedAt": "2026-12-04T20:47:13.051Z",
+        "fetchedAt": "2026-12-05T07:40:48.427Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "5e89e2253ae00e156125d7c5fef2f2879151ab85960689d0a5482aeef992682f"
+        "rawSha256": "cefaf0aea5dc6c8cff9bc271441692c70878d73849cc2adc3181971fe7eb5a3a"
       }
     },
     {
@@ -857,10 +857,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/provas-fraude-eleicao-software-aumentou-votos-de-lula-com-queda-abstencao-falso/",
-        "fetchedAt": "2026-12-04T20:47:12.612Z",
+        "fetchedAt": "2026-12-05T07:40:46.731Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "d1a10654700b3211cc7693ec1804499e9c721059fd2bfc9c0f6075bac37b14e0"
+        "rawSha256": "277e3a28c3f487486ede9adaf9a09644a67ef6bf3940bb9e6c40bb132aae10b5"
       }
     },
     {
@@ -878,10 +878,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-bolsonaro-hospital-2025-fora-de-contexto/",
-        "fetchedAt": "2026-12-04T20:47:15.532Z",
+        "fetchedAt": "2026-12-05T07:40:49.703Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "b980acfa25428c37babd2ac8d80dc598a1dc3660b83e43f973668746504e787f"
+        "rawSha256": "3d8bca52eb9cf759770adf878c07f2114d301a387ebc596a0ebc846b34197594"
       }
     },
     {
@@ -899,10 +899,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/atendimento-digital-burger-king-nao-foi-motivado-fim-da-escala/",
-        "fetchedAt": "2026-12-04T20:47:11.029Z",
+        "fetchedAt": "2026-12-05T07:40:45.072Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "2e911df907a0a53bfc41c31b591de636e5fb7a51162feb28d916e3f54ec74cc0"
+        "rawSha256": "a3783af45319002d428f253fee4d83f939a29d7a640c63367f0202cdf2f9b15e"
       }
     },
     {
@@ -1025,10 +1025,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostrando-descarte-de-melancias-e-antigo/",
-        "fetchedAt": "2026-12-04T20:47:09.136Z",
+        "fetchedAt": "2026-12-05T07:40:43.749Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a2628d4b848a1718172decfefc3e0f1adf4c60995d00ac605e251cd46035ff74"
+        "rawSha256": "1539aeb5062575a2b3fef40904c3423d0198129dcf3487e01b7ad7bcf8d87098"
       }
     },
     {
@@ -1046,10 +1046,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-programa-pe-de-meia-tenha-sido-cancelado-por-falta-de-verba/",
-        "fetchedAt": "2026-12-04T20:47:07.970Z",
+        "fetchedAt": "2026-12-05T07:40:42.273Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "7ffeb7d9a2fe25f3d644c137c7088b60d3f532d65d365cbfe121a4c3820661dd"
+        "rawSha256": "1ec483f91bc2eb45f45f6935920e9244a2afef2691ce547a4349b6666b9dcf70"
       }
     },
     {
@@ -1508,10 +1508,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
-        "fetchedAt": "2026-12-04T20:47:05.935Z",
+        "fetchedAt": "2026-12-05T07:40:39.207Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "926db808f7a9e954c24d800072d7b8b24931c8c0909a126119e896ba4fc3475e"
+        "rawSha256": "5ca8c830a362b405befd054266c2967c9af788712254c4788b5b93f780d51b23"
       }
     },
     {
@@ -1760,10 +1760,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-votacoes-de-lula-e-flavio-bolsonaro-tenham-sido-trocadas/",
-        "fetchedAt": "2026-12-04T20:47:04.650Z",
+        "fetchedAt": "2026-12-05T07:40:37.598Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8e3c887144e7d4167e3eaf6879654e3ccaec06e5e78a13f19ebe202a82aad52b"
+        "rawSha256": "28ef64a469ddf11cf21013e8556b5fb7a4b4fce7188c20069753880ca314e9fe"
       }
     },
     {
@@ -1844,10 +1844,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-04T20:47:04.529Z",
+        "fetchedAt": "2026-12-05T07:40:36.077Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a94bfd72be27ce6266f394cd82e807fdbb993b4c2938ca4b9ca568bce868c36e"
+        "rawSha256": "b1dd6864eaf3c458aeb4cffed300ce9b45715dc80969c9ff426652df589d7961"
       }
     },
     {
@@ -1928,10 +1928,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-de-pessoas-procurando-comida-em-caminhao-de-lixo-em-fortaleza-e-de-2021/",
-        "fetchedAt": "2026-12-04T20:47:02.890Z",
+        "fetchedAt": "2026-12-05T07:40:34.277Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "dbbb612ca62d8b896476638d3f248ade02d42c596d7ec915dbb02c83db0e4a6f"
+        "rawSha256": "25746e9dc08aa477a3e1191528d0fb497ffff769caef6be6a2a863b7c6072f28"
       }
     },
     {
@@ -2054,10 +2054,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos/",
-        "fetchedAt": "2026-12-04T20:47:01.426Z",
+        "fetchedAt": "2026-12-05T07:40:32.900Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "7a3c780e002b7310ef0d9982d7325e9ca6a9d083cbef06617a09a4dfa04077ff"
+        "rawSha256": "073647a17738815987cc31f5c25a23269b9101b3c31e63cb542c477b8d79cf0f"
       }
     },
     {
