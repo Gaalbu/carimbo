@@ -1,7 +1,91 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:57:41.991Z",
+  "generatedAt": "2026-12-08T18:16:48.052Z",
   "reviews": [
+    {
+      "id": "0a794e60e2ee2d99",
+      "checkerId": "aos-fatos",
+      "claimText": "Governo corta mais de 50 mil em auxílios no Nordeste",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-08",
+      "reviewDate": "2026-12-08",
+      "reviewUrl": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/video-protesto-pagamento-auxilio-estadual-federal/",
+        "fetchedAt": "2026-12-08T18:16:28.715Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "5b4b482369f0985cf7a28f894387badc9627699a0a3e2733b62ffb3827976800"
+      }
+    },
+    {
+      "id": "a0c882a806feb93c",
+      "checkerId": "aos-fatos",
+      "claimText": "O consumo de pombo vai se tornando cada vez mais comum na Argentina de Milei",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-08",
+      "reviewDate": "2026-12-08",
+      "reviewUrl": "https://www.aosfatos.org/noticias/video-captura-pombos-mexico-argentina/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/video-captura-pombos-mexico-argentina/",
+        "fetchedAt": "2026-12-08T18:16:29.719Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "39914c30bfbe0e18e4d6f0d01b5118d059e4662897ded2f19d86406a63d69edb"
+      }
+    },
+    {
+      "id": "095dbc868b4bb021",
+      "checkerId": "aos-fatos",
+      "claimText": "Lula pode ser preso por Trump em janeiro de 2027 após quebra de sigilo",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-07",
+      "reviewDate": "2026-12-07",
+      "reviewUrl": "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/lula-preso-eua-janeiro-2027/",
+        "fetchedAt": "2026-12-08T18:16:31.717Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "2bcbe824f5f40933af6250512ae67240ba92e7ac3efdae4a91e0f4b16e819a30"
+      }
+    },
+    {
+      "id": "6ae36f8ece18a236",
+      "checkerId": "aos-fatos",
+      "claimText": "Flávio Bolsonaro voltou ao Brasil",
+      "claimant": "desinformação",
+      "claimDate": "2026-12-07",
+      "reviewDate": "2026-12-07",
+      "reviewUrl": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/",
+      "headline": null,
+      "textualRating": "falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/",
+        "fetchedAt": "2026-12-08T18:16:30.722Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "419c94c76dc59e645d3a198033e95796dbbbdf994aab4eea2ad16a1a85fe59df"
+      }
+    },
     {
       "id": "9d777a69b37f09a5",
       "checkerId": "estadao-verifica",
@@ -17,10 +101,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-08T01:57:17.004Z",
+        "fetchedAt": "2026-12-08T18:16:27.783Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "98cb6671a50b438fab8cc6b788dd7e90239bbf3b23f0f94d9a0bfcf4aa5b587a"
+        "rawSha256": "732d788752d68c82f00f0d58fba812df883ace3ad3125c1e6c7282fb5384e14a"
       }
     },
     {
@@ -38,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
-        "fetchedAt": "2026-12-08T01:57:18.265Z",
+        "fetchedAt": "2026-12-08T18:16:31.154Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "57aea37c06fc07bf532635a71ecaec8428cc63a715ea225b1941a5eebb82d634"
+        "rawSha256": "fb8135b081044583ef068a038a8608f1df48925906c386efceff95783c45a57c"
       }
     },
     {
@@ -59,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-08T01:57:24.784Z",
+        "fetchedAt": "2026-12-08T18:16:35.013Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "14fcda0c69521f1f5321c907fa5a458a006ea28d24784c2b283ec46bac5d98fb"
+        "rawSha256": "0ff4b0b823cee49c6590f63f4dd4f73adccfa0abb4cf7d86895f65663fcf6996"
       }
     },
     {
@@ -80,10 +164,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-08T01:57:23.112Z",
+        "fetchedAt": "2026-12-08T18:16:33.922Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "448bc51e93dd8beabbec21318a28194808d395fd5af94833716b0696f4669ecd"
+        "rawSha256": "e3cc142aeac94cce71607b6da0e18bb1605020332022ed1c1e7b304c90850b6c"
       }
     },
     {
@@ -101,10 +185,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/jornal-nacional-governo-lula-insetos/",
-        "fetchedAt": "2026-12-06T20:28:33.415Z",
+        "fetchedAt": "2026-12-08T18:16:32.747Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "2452706a8d95cbfea5135f0441bfa83e081d4775ca90d3d0f06fd52567bef7ae"
+        "rawSha256": "b30a9bd4b2071a48137a67c0a36cd9a50a4d40896e46f3d5a12df058bdc0ab14"
       }
     },
     {
@@ -122,10 +206,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
-        "fetchedAt": "2026-12-08T01:57:27.430Z",
+        "fetchedAt": "2026-12-08T18:16:37.193Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ba202db92a4f42499c29e6605a9f569fb9c3cf9baba8782a6901c48dc4236ead"
+        "rawSha256": "71329673e556da7168b2bda9049c38b6fc9fdab7c36a15729b4a92fb3cebedec"
       }
     },
     {
@@ -143,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso/",
-        "fetchedAt": "2026-12-08T01:57:25.174Z",
+        "fetchedAt": "2026-12-08T18:16:36.087Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "5cebfbd220da7eded04a6a9f4f4f7dc30f258e72ca667134ea38b223c2bd5f6e"
+        "rawSha256": "ea0c70af0e9ef1ad7ce2293886e86af7b77301ad5541d7c622ff8e28a076a416"
       }
     },
     {
@@ -164,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-08T01:57:21.425Z",
+        "fetchedAt": "2026-12-08T18:16:33.725Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "545d529d53cf5509a8eb7651b24bc6a10dada45b4fb00ffc8d14263fc5c3e425"
+        "rawSha256": "6ec352520a892f5b6caa4b9538032f611921753e0ff678618444a2a94021e929"
       }
     },
     {
@@ -185,7 +269,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/lula-acionou-justica-para-receber-dinheiro-de-outro-apartamento-e-nao-do-triplex-da-lava-jato/",
-        "fetchedAt": "2026-12-06T20:28:36.513Z",
+        "fetchedAt": "2026-12-08T18:16:35.714Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "05478d96b366f7d6bc7128e7cfe50d8fe7f754d48d2e32ad4c0a72e6f746c56e"
@@ -206,10 +290,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eua-nao-anunciaram-que-podem-invadir-brasil-a-qualquer-momento-para-combater-narcotraficantes/",
-        "fetchedAt": "2026-12-08T01:57:31.898Z",
+        "fetchedAt": "2026-12-08T18:16:40.063Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ada1da6793e82c11a6db616c127a988bd52929f6dcd550e9d0f1199eda1f0178"
+        "rawSha256": "c5c80093ccb1bc6ea04516b49daecbfd7ac8061cde50f477d177039931cda5d6"
       }
     },
     {
@@ -227,10 +311,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
-        "fetchedAt": "2026-12-08T01:57:27.754Z",
+        "fetchedAt": "2026-12-08T18:16:37.989Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "00b83800e959ad8d3ad3c06b4b70b3c8091a293a6a6e605f48abe9fdc5312825"
+        "rawSha256": "c1161acaea074f76b1dd1cfa5a8891a8efee31e7fa27f60dcaf8e099594e32a2"
       }
     },
     {
@@ -248,7 +332,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/plano-do-governo-lula-nao-recomendou-a-substituicao-de-carne-vermelha-por-insetos/",
-        "fetchedAt": "2026-12-06T20:28:35.512Z",
+        "fetchedAt": "2026-12-08T18:16:34.867Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "8dab1fee8b87fa5e0f7abe14e22ff7b44b629d984dd7bdc50d3f20674b8d1230"
@@ -311,7 +395,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/atacadao-instalou-terminais-de-autoatendimento-em-2018-nao-apos-o-fim-da-escala-6x1/",
-        "fetchedAt": "2026-12-06T20:28:37.509Z",
+        "fetchedAt": "2026-12-08T18:16:36.728Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "29a3339104b37cee868df7b8c1edf144d77b3df97a9e0480d1cca6db01cddb74"
@@ -332,7 +416,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/posts-enganam-ao-insinuar-que-planalto-foi-iluminado-de-vermelho-em-alusao-ao-pt/",
-        "fetchedAt": "2026-12-06T20:28:38.509Z",
+        "fetchedAt": "2026-12-08T18:16:37.853Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "95686323d6c69d449092fd0ccd6c90cfd61a2cd32f6748e428c6037092bb4251"
@@ -374,7 +458,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/congresso-corte-orcamento-universidades/",
-        "fetchedAt": "2026-12-06T20:28:40.531Z",
+        "fetchedAt": "2026-12-08T18:16:39.713Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "695e15a66d4c9778af931cc0dc7afbab8e4bedbc523b000bfd3ff4759cdd14df"
@@ -395,10 +479,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/governo-lula-novas-regras-aposentadoria/",
-        "fetchedAt": "2026-12-06T20:28:39.512Z",
+        "fetchedAt": "2026-12-08T18:16:38.717Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a2e2f744a470c8460cdf2ffaeb077dac764399a22bec92166f0003e1d6d76b01"
+        "rawSha256": "b99285bde8a0b9c30254705e73e66c3c5ca9c9619b353678c971150a7d87d2fe"
       }
     },
     {
@@ -542,10 +626,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/comemoracao-nazista-eleicoes-espanholas/",
-        "fetchedAt": "2026-12-06T20:28:42.513Z",
+        "fetchedAt": "2026-12-08T18:16:41.754Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "6e8b98e9da9c8ccc7406b8a920aff790895c068261a69e418abd7cb1f81ccbc5"
+        "rawSha256": "3625c2a589028e87e182a6bdbac06aeb4df6fa73840524a56be3fcc34ba93b08"
       }
     },
     {
@@ -584,7 +668,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/jair-bolsonaro-hospital/",
-        "fetchedAt": "2026-12-06T20:28:41.511Z",
+        "fetchedAt": "2026-12-08T18:16:40.732Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "e667bdc948dfcfdb4a2fe29abcdd46913fa2ee738ea45ba7dcd2896d84a640b9"
@@ -668,7 +752,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/trump-investigacao-eleicoes-brasileiras/",
-        "fetchedAt": "2026-12-06T20:28:43.510Z",
+        "fetchedAt": "2026-12-08T18:16:42.864Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "2c417863810983673889d07e4e9cc58e245a35c40a1b1a5557272fb093ca6294"
@@ -689,10 +773,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/tumulo-presidente-lula/",
-        "fetchedAt": "2026-12-06T20:28:44.607Z",
+        "fetchedAt": "2026-12-08T18:16:43.715Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "190f9711f958af92273d46a0c99412e1ad08ed62d953027ef9d7e113c0ea7ed4"
+        "rawSha256": "80a089cd9931fc4f0b923adb166e570a377c107531965fa7509a62e9502732eb"
       }
     },
     {
@@ -710,10 +794,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/trump-prender-moraes/",
-        "fetchedAt": "2026-12-06T20:28:45.511Z",
+        "fetchedAt": "2026-12-08T18:16:44.858Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "60d34c779b61ec8afe845bb0c02e894fc0bb53060252d3c60c4a77c763a9b6c5"
+        "rawSha256": "ad39731d3927aa803fb90aeb4a918e259f4543484c7c21e4404b260c706de623"
       }
     },
     {
@@ -731,10 +815,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/stf-acoes-judiciais-remedios-SUS/",
-        "fetchedAt": "2026-12-06T20:28:46.516Z",
+        "fetchedAt": "2026-12-08T18:16:45.720Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a3ca724641b9cf5b22c23555162306d3204dd5bf4a25048d98cfe912cc5a2999"
+        "rawSha256": "14bce6bb16d79369f244a4bab3f5c303f19a4ad03fb6d6e4a1752bb2ee15f1e1"
       }
     },
     {
@@ -794,10 +878,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/foto-jair-bolsonaro-medicos/",
-        "fetchedAt": "2026-12-06T20:28:47.520Z",
+        "fetchedAt": "2026-12-08T18:16:46.724Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "32ee30e95385f21415ebd6c5b308238083e5238daf04a2fedb3e5dd4079d96c1"
+        "rawSha256": "d720233991b7153481edeb25ad33a56f408a6c08b08cee6d04059df8eeb940f4"
       }
     },
     {
@@ -857,7 +941,7 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.aosfatos.org/noticias/flavio-bolsonaro-impeachment-moraes/",
-        "fetchedAt": "2026-12-06T20:28:48.527Z",
+        "fetchedAt": "2026-12-08T18:16:47.874Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "8e95ffabd3ba7ed970f704bb2f80a757e7feecb1f1a3dd7abecaed34bac423ef"
@@ -1130,10 +1214,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostrando-descarte-de-melancias-e-antigo/",
-        "fetchedAt": "2026-12-08T01:57:41.974Z",
+        "fetchedAt": "2026-12-08T18:16:48.040Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "24529914ceda6411763f97711c24f89f35c87806c74dbc4e491091184741132a"
+        "rawSha256": "067475865c7b5f3457ea0ff4c2520b9ebe20a0443358b230c192ef6ab123cf66"
       }
     },
     {
@@ -1151,10 +1235,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-programa-pe-de-meia-tenha-sido-cancelado-por-falta-de-verba/",
-        "fetchedAt": "2026-12-08T01:57:40.531Z",
+        "fetchedAt": "2026-12-08T18:16:47.023Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "623b33541e78c626e76fa287a0a689b639b8ad00be79d84f868ba285251a1845"
+        "rawSha256": "81d5729ba869a4d3aabe11bb5aaafd25f90cbe6684701960a8a3a1130add83ff"
       }
     },
     {
@@ -1613,10 +1697,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
-        "fetchedAt": "2026-12-08T01:57:38.361Z",
+        "fetchedAt": "2026-12-08T18:16:44.999Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "7c1de5dfce561b5f7f2b2876b3c607c9832602fec2d6f3b9a337025cf630f67f"
+        "rawSha256": "98ee430d481b3998e7cc1e0b95e1f438525269325a4ff8cfa0acb7dc4e6b12da"
       }
     },
     {
@@ -1865,10 +1949,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-votacoes-de-lula-e-flavio-bolsonaro-tenham-sido-trocadas/",
-        "fetchedAt": "2026-12-08T01:57:37.115Z",
+        "fetchedAt": "2026-12-08T18:16:44.024Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "2c5d05f593833ecca12024e2c58c5cb8295dc1c80020b8d7b325ec9c8b624173"
+        "rawSha256": "9f659da71016b8ec5a47ac97337a846302d662f8c53c4507dc5a934117ed3c67"
       }
     },
     {
@@ -1949,10 +2033,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-08T01:57:35.904Z",
+        "fetchedAt": "2026-12-08T18:16:43.024Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "55d9ee21c05ae1de7973fea2cd8bf69b79d9bd160e2e48518431c40f3b8e21bb"
+        "rawSha256": "916276b82758cf69666d26333f342b355f50853055a8894f6e863833463540a9"
       }
     },
     {
@@ -2033,10 +2117,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-de-pessoas-procurando-comida-em-caminhao-de-lixo-em-fortaleza-e-de-2021/",
-        "fetchedAt": "2026-12-08T01:57:33.864Z",
+        "fetchedAt": "2026-12-08T18:16:41.971Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8e0c75b50194a7b5f1842fdc33e90c4b641dd0f5f08df977df8871d947a6c731"
+        "rawSha256": "e513cc9716c6bc1af9393b2ca9c47a9cbdc6c7a8c0384b508f9f2c86d21228a8"
       }
     },
     {
@@ -2159,10 +2243,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos/",
-        "fetchedAt": "2026-12-08T01:57:33.571Z",
+        "fetchedAt": "2026-12-08T18:16:41.115Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "15cb08100948f7163f05372436107dbd059bb492af179a0f7c35c7f9ad0b8c50"
+        "rawSha256": "579e0999290302fd948bd48cffdb178acce0501399936365177df1e8cb13f97c"
       }
     },
     {
