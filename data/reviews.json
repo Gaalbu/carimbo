@@ -1,7 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:01:52.173Z",
+  "generatedAt": "2026-12-08T01:57:41.991Z",
   "reviews": [
+    {
+      "id": "9d777a69b37f09a5",
+      "checkerId": "estadao-verifica",
+      "claimText": "Brasil exige auditoria internacional do resultado das eleições",
+      "claimant": "Boatos de redes sociais",
+      "claimDate": "2026-12-07",
+      "reviewDate": "2026-12-07",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
+      "headline": "Post pede fiscalização internacional de eleições a  entidades que já avalizaram processo e resultado",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
+        "fetchedAt": "2026-12-08T01:57:17.004Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "98cb6671a50b438fab8cc6b788dd7e90239bbf3b23f0f94d9a0bfcf4aa5b587a"
+      }
+    },
+    {
+      "id": "c48a69978b3313ee",
+      "checkerId": "estadao-verifica",
+      "claimText": "Após vitória esmagadora das direita, Espanha começa a expulsar invasores",
+      "claimant": "Boato de redes sociais",
+      "claimDate": "2026-12-07",
+      "reviewDate": "2026-12-07",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
+      "headline": "Vídeo em que policiais deslocam  imigrantes em Ceuta é anterior às eleições espanholas",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
+        "fetchedAt": "2026-12-08T01:57:18.265Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "57aea37c06fc07bf532635a71ecaec8428cc63a715ea225b1941a5eebb82d634"
+      }
+    },
     {
       "id": "52ba3782584bdac0",
       "checkerId": "estadao-verifica",
@@ -17,10 +59,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-07T08:01:29.773Z",
+        "fetchedAt": "2026-12-08T01:57:24.784Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "24d047c7abd16766f8f6b0212dfb2d88d1385ac7bdfd13c535c8c19f48a8aac1"
+        "rawSha256": "14fcda0c69521f1f5321c907fa5a458a006ea28d24784c2b283ec46bac5d98fb"
       }
     },
     {
@@ -38,10 +80,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-07T08:01:28.466Z",
+        "fetchedAt": "2026-12-08T01:57:23.112Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "cfd00cd5337af1e1f252fedca433c9da6885ab494edf519404bf556c7010ac6f"
+        "rawSha256": "448bc51e93dd8beabbec21318a28194808d395fd5af94833716b0696f4669ecd"
       }
     },
     {
@@ -80,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
-        "fetchedAt": "2026-12-07T08:01:31.038Z",
+        "fetchedAt": "2026-12-08T01:57:27.430Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "6f720098e6a0a802ae56e8629e6241a7fcb38b0db81f8203b5440230db536057"
+        "rawSha256": "ba202db92a4f42499c29e6605a9f569fb9c3cf9baba8782a6901c48dc4236ead"
       }
     },
     {
@@ -101,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso/",
-        "fetchedAt": "2026-12-07T08:01:30.030Z",
+        "fetchedAt": "2026-12-08T01:57:25.174Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "cae08e62ebdecc9c379e774aebfbda44b0153bbe71e543bec6d3d928171ea9f7"
+        "rawSha256": "5cebfbd220da7eded04a6a9f4f4f7dc30f258e72ca667134ea38b223c2bd5f6e"
       }
     },
     {
@@ -122,10 +164,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-07T08:01:27.072Z",
+        "fetchedAt": "2026-12-08T01:57:21.425Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "42cb23184a6a10bc1f424c0e32e9383c77382c994b45c794174b731c916f4f54"
+        "rawSha256": "545d529d53cf5509a8eb7651b24bc6a10dada45b4fb00ffc8d14263fc5c3e425"
       }
     },
     {
@@ -164,10 +206,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eua-nao-anunciaram-que-podem-invadir-brasil-a-qualquer-momento-para-combater-narcotraficantes/",
-        "fetchedAt": "2026-12-07T08:01:35.585Z",
+        "fetchedAt": "2026-12-08T01:57:31.898Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "46e662bf7baa08408d2435c7c880a75be9394907b6ee574f515eefb657b5d971"
+        "rawSha256": "ada1da6793e82c11a6db616c127a988bd52929f6dcd550e9d0f1199eda1f0178"
       }
     },
     {
@@ -185,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
-        "fetchedAt": "2026-12-07T08:01:31.957Z",
+        "fetchedAt": "2026-12-08T01:57:27.754Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c81c80c288081c435be5a26025d00ddf1b036f28ceabefc9d73ddf20741220d6"
+        "rawSha256": "00b83800e959ad8d3ad3c06b4b70b3c8091a293a6a6e605f48abe9fdc5312825"
       }
     },
     {
@@ -1088,10 +1130,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-mostrando-descarte-de-melancias-e-antigo/",
-        "fetchedAt": "2026-12-07T08:01:46.143Z",
+        "fetchedAt": "2026-12-08T01:57:41.974Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "1083d951c697951a619a1f1c9f1252384b574750ba4060055298258952289f18"
+        "rawSha256": "24529914ceda6411763f97711c24f89f35c87806c74dbc4e491091184741132a"
       }
     },
     {
@@ -1109,10 +1151,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-programa-pe-de-meia-tenha-sido-cancelado-por-falta-de-verba/",
-        "fetchedAt": "2026-12-07T08:01:44.879Z",
+        "fetchedAt": "2026-12-08T01:57:40.531Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "e7d7257414769b7ba36450bad009923c9f283858d92562e98ebae4ac8b128ba6"
+        "rawSha256": "623b33541e78c626e76fa287a0a689b639b8ad00be79d84f868ba285251a1845"
       }
     },
     {
@@ -1571,10 +1613,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
-        "fetchedAt": "2026-12-07T08:01:42.489Z",
+        "fetchedAt": "2026-12-08T01:57:38.361Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "e442cb23b8a5f107ed02abaa19d05b2a7a05d7ce27269f4fcd1afef672e8a061"
+        "rawSha256": "7c1de5dfce561b5f7f2b2876b3c607c9832602fec2d6f3b9a337025cf630f67f"
       }
     },
     {
@@ -1823,10 +1865,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-votacoes-de-lula-e-flavio-bolsonaro-tenham-sido-trocadas/",
-        "fetchedAt": "2026-12-07T08:01:41.117Z",
+        "fetchedAt": "2026-12-08T01:57:37.115Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "49e0f896b1f313cadc727e64b68005de780f8d4f204082d9d551d913792552ec"
+        "rawSha256": "2c5d05f593833ecca12024e2c58c5cb8295dc1c80020b8d7b325ec9c8b624173"
       }
     },
     {
@@ -1907,10 +1949,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-07T08:01:39.515Z",
+        "fetchedAt": "2026-12-08T01:57:35.904Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "65d3a3489462d8799e1f83678b29e6145a8703b524a314f3f9602e604ea0327d"
+        "rawSha256": "55d9ee21c05ae1de7973fea2cd8bf69b79d9bd160e2e48518431c40f3b8e21bb"
       }
     },
     {
@@ -1991,10 +2033,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-de-pessoas-procurando-comida-em-caminhao-de-lixo-em-fortaleza-e-de-2021/",
-        "fetchedAt": "2026-12-07T08:01:38.206Z",
+        "fetchedAt": "2026-12-08T01:57:33.864Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "1993c9fde38e757c43b4c48ade50c20ad0c94d49d9ed8c47abdea463e6c3a2fa"
+        "rawSha256": "8e0c75b50194a7b5f1842fdc33e90c4b641dd0f5f08df977df8871d947a6c731"
       }
     },
     {
@@ -2117,10 +2159,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos/",
-        "fetchedAt": "2026-12-07T08:01:36.724Z",
+        "fetchedAt": "2026-12-08T01:57:33.571Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "09a05763cf67912bdbda6b0fce2e69a3b118e90af78ce8776df90830748178e9"
+        "rawSha256": "15cb08100948f7163f05372436107dbd059bb492af179a0f7c35c7f9ad0b8c50"
       }
     },
     {
