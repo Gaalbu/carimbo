@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:16:48.052Z",
+  "generatedAt": "2026-12-09T03:47:06.674Z",
   "reviews": [
     {
       "id": "0a794e60e2ee2d99",
@@ -21,6 +21,27 @@
         "method": "claimreview",
         "parserVersion": "claimreview@1",
         "rawSha256": "5b4b482369f0985cf7a28f894387badc9627699a0a3e2733b62ffb3827976800"
+      }
+    },
+    {
+      "id": "8c49d19ff59e6878",
+      "checkerId": "estadao-verifica",
+      "claimText": "Após 16 dias internado, Bolsonaro deixa hospital",
+      "claimant": "Boato de redes sociais",
+      "claimDate": "2026-12-08",
+      "reviewDate": "2026-12-08",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/",
+      "headline": "Vídeo de Bolsonaro deixando hospital em meio a gritos do público não é recente",
+      "textualRating": "Fora de contexto",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/",
+        "fetchedAt": "2026-12-09T03:46:41.185Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "b11275d235119683f8572c831c499e6d78dc441613d5298989b031481ad24aaa"
       }
     },
     {
@@ -101,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-08T18:16:27.783Z",
+        "fetchedAt": "2026-12-09T03:46:43.433Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "732d788752d68c82f00f0d58fba812df883ace3ad3125c1e6c7282fb5384e14a"
+        "rawSha256": "7bc5e8499d07bfe3ab6fba610bb992aa709b0206cb45d374d76ce4db85ee4567"
       }
     },
     {
@@ -122,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
-        "fetchedAt": "2026-12-08T18:16:31.154Z",
+        "fetchedAt": "2026-12-09T03:46:46.450Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "fb8135b081044583ef068a038a8608f1df48925906c386efceff95783c45a57c"
+        "rawSha256": "49a865cc9f429413389586f4f0de7a922ce10bedbdee3ccae65542a10ca3fdbf"
       }
     },
     {
@@ -143,10 +164,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-08T18:16:35.013Z",
+        "fetchedAt": "2026-12-09T03:46:51.538Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "0ff4b0b823cee49c6590f63f4dd4f73adccfa0abb4cf7d86895f65663fcf6996"
+        "rawSha256": "d884959ac8ad38b092466bb4b549dca8ea67f553b7293453bb42bd7fd1345265"
       }
     },
     {
@@ -164,10 +185,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-08T18:16:33.922Z",
+        "fetchedAt": "2026-12-09T03:46:50.239Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "e3cc142aeac94cce71607b6da0e18bb1605020332022ed1c1e7b304c90850b6c"
+        "rawSha256": "a369f9fd40a161ab022d7ae5680a6bddc18971d489d266ef838a0a2d89390d30"
       }
     },
     {
@@ -206,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
-        "fetchedAt": "2026-12-08T18:16:37.193Z",
+        "fetchedAt": "2026-12-09T03:46:52.713Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "71329673e556da7168b2bda9049c38b6fc9fdab7c36a15729b4a92fb3cebedec"
+        "rawSha256": "89d46a7a420de708fd6b2c9a20a31072ec08ec2f6b0cba8d52ccac54c197f673"
       }
     },
     {
@@ -227,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso/",
-        "fetchedAt": "2026-12-08T18:16:36.087Z",
+        "fetchedAt": "2026-12-09T03:46:51.899Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ea0c70af0e9ef1ad7ce2293886e86af7b77301ad5541d7c622ff8e28a076a416"
+        "rawSha256": "14acb2cb638afdde211fdf49f85568ca27933dcb096be7b8e7a52f47b5b5f02a"
       }
     },
     {
@@ -248,10 +269,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-08T18:16:33.725Z",
+        "fetchedAt": "2026-12-09T03:46:47.746Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "6ec352520a892f5b6caa4b9538032f611921753e0ff678618444a2a94021e929"
+        "rawSha256": "aaa8ead8a77cf561cb42db8237b44b08618469f7b5114d561c2f67e3680cd07c"
       }
     },
     {
@@ -290,10 +311,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eua-nao-anunciaram-que-podem-invadir-brasil-a-qualquer-momento-para-combater-narcotraficantes/",
-        "fetchedAt": "2026-12-08T18:16:40.063Z",
+        "fetchedAt": "2026-12-09T03:46:56.608Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c5c80093ccb1bc6ea04516b49daecbfd7ac8061cde50f477d177039931cda5d6"
+        "rawSha256": "a2d3a8cd7f57cdec36c05904a3c364053ac7c27c410c4f9e1a63bb7ea4546b29"
       }
     },
     {
@@ -311,10 +332,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
-        "fetchedAt": "2026-12-08T18:16:37.989Z",
+        "fetchedAt": "2026-12-09T03:46:54.914Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c1161acaea074f76b1dd1cfa5a8891a8efee31e7fa27f60dcaf8e099594e32a2"
+        "rawSha256": "adee9940f8349199a75d44db936b7aeae4bf0cfdca67ad721f48c8947f4c89e7"
       }
     },
     {
@@ -1235,10 +1256,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-programa-pe-de-meia-tenha-sido-cancelado-por-falta-de-verba/",
-        "fetchedAt": "2026-12-08T18:16:47.023Z",
+        "fetchedAt": "2026-12-09T03:47:06.661Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "81d5729ba869a4d3aabe11bb5aaafd25f90cbe6684701960a8a3a1130add83ff"
+        "rawSha256": "da93a866627d758632db741bf4db05247a7a92f7e27e5de200eaaee793e3010b"
       }
     },
     {
@@ -1697,10 +1718,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-disse-que-lulinha-fiscalizara-entregas-do-governo/",
-        "fetchedAt": "2026-12-08T18:16:44.999Z",
+        "fetchedAt": "2026-12-09T03:47:04.690Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "98ee430d481b3998e7cc1e0b95e1f438525269325a4ff8cfa0acb7dc4e6b12da"
+        "rawSha256": "3f470852087230a383b7638903ce0986e6be76183c03c041c30a3f39c426cf04"
       }
     },
     {
@@ -1949,10 +1970,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-votacoes-de-lula-e-flavio-bolsonaro-tenham-sido-trocadas/",
-        "fetchedAt": "2026-12-08T18:16:44.024Z",
+        "fetchedAt": "2026-12-09T03:47:03.099Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "9f659da71016b8ec5a47ac97337a846302d662f8c53c4507dc5a934117ed3c67"
+        "rawSha256": "e6a32b1f46f5f2497a4a65e54305b522584bfbe992532841fe95899cb1a8738b"
       }
     },
     {
@@ -2033,10 +2054,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-08T18:16:43.024Z",
+        "fetchedAt": "2026-12-09T03:47:01.844Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "916276b82758cf69666d26333f342b355f50853055a8894f6e863833463540a9"
+        "rawSha256": "dfc0192467946c01a38cce85d23a39e18e5c7462305cf9d33360fddc6e34c4f6"
       }
     },
     {
@@ -2117,10 +2138,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-de-pessoas-procurando-comida-em-caminhao-de-lixo-em-fortaleza-e-de-2021/",
-        "fetchedAt": "2026-12-08T18:16:41.971Z",
+        "fetchedAt": "2026-12-09T03:47:00.174Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "e513cc9716c6bc1af9393b2ca9c47a9cbdc6c7a8c0384b508f9f2c86d21228a8"
+        "rawSha256": "8be9dd335346b3f55e368ea6d461429de6a24d8155a859fada54c15a450fb39f"
       }
     },
     {
@@ -2243,10 +2264,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos/",
-        "fetchedAt": "2026-12-08T18:16:41.115Z",
+        "fetchedAt": "2026-12-09T03:46:58.693Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "579e0999290302fd948bd48cffdb178acce0501399936365177df1e8cb13f97c"
+        "rawSha256": "3e01c6f53c68f5ff90aee22151ce9efc74584a6d1c5cc2e60d21344cabb867a2"
       }
     },
     {
