@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:14:05.528Z",
+  "generatedAt": "2026-12-12T05:52:00.593Z",
   "reviews": [
     {
       "id": "1b2b390d45847ed7",
@@ -38,10 +38,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-lula-milei-cupula-mercosul-gerada-ia/",
-        "fetchedAt": "2026-12-11T09:13:38.648Z",
+        "fetchedAt": "2026-12-12T05:51:34.572Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8ffb83e57e86dc564c9969b9fd8cd98154b0089884fa18afe95b0e7e3504ee4e"
+        "rawSha256": "9b38eec0f9a9d053da4887098f1be4ff123a152e08bf5568ffc01b622739214f"
       }
     },
     {
@@ -185,10 +185,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-enganono-racionamento-estiagem-sergipe-governo-federal/",
-        "fetchedAt": "2026-12-11T09:13:43.259Z",
+        "fetchedAt": "2026-12-12T05:51:36.731Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8fedaa4946deb13b2be1703899f4b82e9a01c439dfa2003583ac9c2df1b922ee"
+        "rawSha256": "e7b9ce1dc75ccb65583ba06fe42ae9790a36b7c84a60a3aeafb51edfb0e1bf2d"
       }
     },
     {
@@ -206,10 +206,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/",
-        "fetchedAt": "2026-12-11T09:13:40.593Z",
+        "fetchedAt": "2026-12-12T05:51:34.806Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "021cbdc1e340a082832e9d5df93bf9fd37217218b143025c240ef40468e64972"
+        "rawSha256": "54d5eba6e8fde4876e05d3043fa786da31c8ce8bb3d896d23508cd9895834602"
       }
     },
     {
@@ -248,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/",
-        "fetchedAt": "2026-12-11T09:13:43.557Z",
+        "fetchedAt": "2026-12-12T05:51:39.115Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "b5185094a415f7aa292e328671a6aa211ea32985da64e23941cd46bbb46d8e6a"
+        "rawSha256": "4bc8b87edb8a4d3bb5d43148dd56b757311b899edb30e2c82d0a32be81630059"
       }
     },
     {
@@ -332,10 +332,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-11T09:13:45.710Z",
+        "fetchedAt": "2026-12-12T05:51:40.872Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "830dedcc54c3df1943b19e307c1764564551fab5b51395895b288ec48ef6c84d"
+        "rawSha256": "285bc5765d080a4609ad7942107874a7a0961fca1c9afb65a5680246cb2369fb"
       }
     },
     {
@@ -353,10 +353,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
-        "fetchedAt": "2026-12-11T09:13:48.684Z",
+        "fetchedAt": "2026-12-12T05:51:42.656Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "bab18de95dcdbe31d19f11bf967a997583305ecca691ebffed6b09c3f3361a96"
+        "rawSha256": "005b021b8d225265b459994b031d7d240d28b9f8be42e5bae81446cad418e0d0"
       }
     },
     {
@@ -374,10 +374,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-11T09:13:52.134Z",
+        "fetchedAt": "2026-12-12T05:51:47.214Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "847092bd5c5a3c40738d471a9a1cad5e5c6b85042dfa05bded8d7f4f12c244d7"
+        "rawSha256": "8a58d9a611ed50ae55de1379b86107e2f383b03538f8ea57ea9332119b178bd2"
       }
     },
     {
@@ -395,10 +395,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-11T09:13:51.796Z",
+        "fetchedAt": "2026-12-12T05:51:45.728Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ceb704a9b794b06f0b5ad51208466e26f1c0cb9656a2c9a4b463997938e8ef3e"
+        "rawSha256": "e68e3aa0c41f6e08d78b44100a9fdeea7cb26f54110895b60a878e4c07e6615d"
       }
     },
     {
@@ -437,10 +437,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
-        "fetchedAt": "2026-12-11T09:13:55.755Z",
+        "fetchedAt": "2026-12-12T05:51:50.256Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "1c6a6ed187880a861cc61d377a64aa29f046159adc0b5e300e154d430936b74d"
+        "rawSha256": "8834f8e7658e4e97325d8125d1e2c47fbe6b089d9242251699ab6ad99b32c4f7"
       }
     },
     {
@@ -458,10 +458,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso/",
-        "fetchedAt": "2026-12-11T09:13:54.255Z",
+        "fetchedAt": "2026-12-12T05:51:48.731Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "f615d56e4d5ab70b15dc3ae1591c1983573d75e0076260c6328983c9fd63409b"
+        "rawSha256": "1ed275eb7d32b0ffd4d874464f85ae5df1ea9cd6e7bacad8441600cd32335c19"
       }
     },
     {
@@ -479,10 +479,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-11T09:13:50.342Z",
+        "fetchedAt": "2026-12-12T05:51:43.680Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "5ca2ba4ede4a1ce32a96fed0f0083a7e566bb86821659417b737c537b261503c"
+        "rawSha256": "573de493bc4b5c514fb84b25ad2ed997c604b360b0b2ab6448c3386d3c7012c6"
       }
     },
     {
@@ -521,10 +521,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eua-nao-anunciaram-que-podem-invadir-brasil-a-qualquer-momento-para-combater-narcotraficantes/",
-        "fetchedAt": "2026-12-11T09:13:59.569Z",
+        "fetchedAt": "2026-12-12T05:51:55.322Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "6ced2244d1e469327259246be966b980f1696d3343627baf2f4053b38a95d829"
+        "rawSha256": "2c6270067abc4a3afbf1d705f8a74d1db2530664afcb30d4e5041505445c1201"
       }
     },
     {
@@ -542,10 +542,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
-        "fetchedAt": "2026-12-11T09:13:55.982Z",
+        "fetchedAt": "2026-12-12T05:51:52.329Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "eddffedf92a927d4507a1fce7d4882ecfc3153cea02bc1a3b9b4ddabed2670fd"
+        "rawSha256": "ed6996ef7711ca484cb5c64fc08824ff6f2a8351b86f33fae837087a2f21016f"
       }
     },
     {
@@ -2180,10 +2180,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/e-falso-que-votacoes-de-lula-e-flavio-bolsonaro-tenham-sido-trocadas/",
-        "fetchedAt": "2026-12-11T09:14:05.515Z",
+        "fetchedAt": "2026-12-12T05:52:00.581Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a79703dd75511841cf58b38d6c37fb2b6713d909f8ec441739e00843a20b920f"
+        "rawSha256": "2ffea9fe5cb913529e0cfcabae238db0c512b6ba005a8cc8383357f3fde07c9d"
       }
     },
     {
@@ -2264,10 +2264,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/boletins-urna-mostram-vitoria-flavio-bolsonaro-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-11T09:14:03.951Z",
+        "fetchedAt": "2026-12-12T05:52:00.362Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "7fe704f2d5bde2d994b125623ab687fd6fb3fc5805ec7a9373de17e34c560e82"
+        "rawSha256": "d5a09969810d749e662c404f22cbbc3af642d802044e28745333a8dce687f20e"
       }
     },
     {
@@ -2348,10 +2348,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-de-pessoas-procurando-comida-em-caminhao-de-lixo-em-fortaleza-e-de-2021/",
-        "fetchedAt": "2026-12-11T09:14:02.569Z",
+        "fetchedAt": "2026-12-12T05:51:58.985Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c59174b2e4bf8e92f9c4ce62c0fe119d3874cab5cf84e1ec0f2281f45148bb8b"
+        "rawSha256": "4382a7d6b97f17ef1653a70b3e63c51057d1cfac1c39790459eb7758b9ff6727"
       }
     },
     {
@@ -2474,10 +2474,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/vulcoes-submarinos-nao-sao-responsaveis-pelo-el-nino-e-por-aquecer-os-oceanos/",
-        "fetchedAt": "2026-12-11T09:14:00.948Z",
+        "fetchedAt": "2026-12-12T05:51:57.025Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c7850b93496ff44930647b0697abc350a64af160a938e90817985607c3820cb6"
+        "rawSha256": "824bc15ae0a19934982f84cb1e7a0bb63e2bf68ddc98cdf380f453c6270cb6bc"
       }
     },
     {
