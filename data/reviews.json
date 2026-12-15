@@ -1,7 +1,112 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:50:48.817Z",
+  "generatedAt": "2026-12-15T10:03:33.115Z",
   "reviews": [
+    {
+      "id": "2e49dc0eb4547168",
+      "checkerId": "estadao-verifica",
+      "claimText": "Lula e Moacir Bortolozo são a mesma pessoa, e foto das pálpebras de Lula mostra alguém usando uma máscara para se passar por ele",
+      "claimant": "Boato nas redes sociais",
+      "claimDate": "2026-12-14",
+      "reviewDate": "2026-12-14",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso/",
+      "headline": "Foto dos olhos de Lula é manipulada para fazer parecer que presidente usa máscara",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso/",
+        "fetchedAt": "2026-12-15T10:03:16.167Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "91ffa4d3f142a62b3ede7ec1023652a6f3feeaeb9afdfbec12edea469973606e"
+      }
+    },
+    {
+      "id": "34f182280459a985",
+      "checkerId": "estadao-verifica",
+      "claimText": "Vídeo mostra que turistas estão abandonando o Nordeste",
+      "claimant": "Boato nas redes sociais",
+      "claimDate": "2026-12-14",
+      "reviewDate": "2026-12-14",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/praia-com-baixo-movimento-nao-significa-que-turistas-estejam-abandonando-nordeste/",
+      "headline": "Vídeo enganoso mostra falsa crise do turismo em Porto Seguro",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/praia-com-baixo-movimento-nao-significa-que-turistas-estejam-abandonando-nordeste/",
+        "fetchedAt": "2026-12-15T10:03:15.218Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "c20706d82c69a8cb8c43148d0c8e8a0047b7ec3025e31e5383b98b2b6bc5cfee"
+      }
+    },
+    {
+      "id": "6ebddd5ca5eb0564",
+      "checkerId": "estadao-verifica",
+      "claimText": "Vídeo que mostra uma multidão na Avenida Paulista, em São Paulo, protestando contra o governador Tarcísio de Freitas e o prefeito Ricardo Nunes",
+      "claimant": "Boatos de redes sociais",
+      "claimDate": "2026-12-14",
+      "reviewDate": "2026-12-14",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/manifestacao-paulista-contra-tarcisio-enganoso/",
+      "headline": "Vídeo que mostra Paulista lotada não é de manifestação contra Tarcísio e Nunes, mas de ato pró-Lula",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/manifestacao-paulista-contra-tarcisio-enganoso/",
+        "fetchedAt": "2026-12-15T10:03:07.568Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "13629b633a3bd3ae4cc5c27206af27f4ce37feff8f03583ccdb5346c440e57fd"
+      }
+    },
+    {
+      "id": "79564bb494ece483",
+      "checkerId": "estadao-verifica",
+      "claimText": "Nikolas Ferreira publica vídeo contra irmãos Bolsonaro",
+      "claimant": "Redes sociais",
+      "claimDate": "2026-12-14",
+      "reviewDate": "2026-12-14",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/nikolas-ferreira-nao-fez-postagem-contra-cla-bolsonarista-publicacao-antiga-foi-editada-com-ia/",
+      "headline": "Nikolas Ferreira não fez postagem contra ‘clã Bolsonaro’; vídeo antigo foi manipulado",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nikolas-ferreira-nao-fez-postagem-contra-cla-bolsonarista-publicacao-antiga-foi-editada-com-ia/",
+        "fetchedAt": "2026-12-15T10:03:12.621Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "fba9572f0514bd6d8f999100b3d48e7aca8c25139353ad5fe2cddd7a4d54413c"
+      }
+    },
+    {
+      "id": "7bc12027dceca7d7",
+      "checkerId": "estadao-verifica",
+      "claimText": "vídeo mostraria o momento em que votos brancos e nulos foram transferidos para Luís Inácio Lula da Silva.",
+      "claimant": "Boatos em redes sociais",
+      "claimDate": "2026-12-14",
+      "reviewDate": "2026-12-14",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula/",
+      "headline": "Para deslegitimar eleições, empresário espalha vídeo enganoso de transferência de votos para Lula",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula/",
+        "fetchedAt": "2026-12-15T10:03:14.996Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "a50183eb20209874e369da828d25fcccb7b7dd2db37bb3d71dcb46e3cd0ff6d0"
+      }
+    },
     {
       "id": "b982a2f3d0604b4e",
       "checkerId": "aos-fatos",
@@ -80,10 +185,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-lula-milei-cupula-mercosul-gerada-ia/",
-        "fetchedAt": "2026-12-14T07:50:18.726Z",
+        "fetchedAt": "2026-12-15T10:03:19.612Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "f2b54c6f0e71f5e6f1566cbccd7b1f21cf6c14efdac92cca63d4aa6edc48bac5"
+        "rawSha256": "dc2467b62c1f0ff34bcbef6275a28aa6bc993c5b9131b3d8f5096b648c70fd94"
       }
     },
     {
@@ -227,10 +332,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-enganono-racionamento-estiagem-sergipe-governo-federal/",
-        "fetchedAt": "2026-12-14T07:50:16.707Z",
+        "fetchedAt": "2026-12-15T10:03:18.334Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "92ba80f0e4b6747f538650416ff53ddea1606fc79280d7bd61f539869e20bc80"
+        "rawSha256": "48c097d54642c3d76db2d6e18e2993b641c9a5621937cff00c342bfbf4a0ef62"
       }
     },
     {
@@ -248,10 +353,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/",
-        "fetchedAt": "2026-12-14T07:50:19.234Z",
+        "fetchedAt": "2026-12-15T10:03:20.813Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "30f81cceb66fb2728f50a5ef5c538e1e4b7ccc69764afc8fad1749bb15e5ed86"
+        "rawSha256": "a63278926a0475152dc082241afd381b3da261390ad29a9cd24b030d9a79632c"
       }
     },
     {
@@ -290,10 +395,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/",
-        "fetchedAt": "2026-12-14T07:50:21.649Z",
+        "fetchedAt": "2026-12-15T10:03:12.490Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "4d5dec543fcb7dd10c5f94c5a248e2afde55ff01a4e8bf3e689f718b4cec1f24"
+        "rawSha256": "90e836585f53a2494f093866817968cf88944a1cf71a3ac4f201f60b52e2c59f"
       }
     },
     {
@@ -374,10 +479,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-14T07:50:23.877Z",
+        "fetchedAt": "2026-12-15T10:03:23.741Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "4fc9ead908e85ab3a968284468dbb1d34aa8fab246a4643dc72be345ea17e9a9"
+        "rawSha256": "05ee0a96e9522082154f76ca9bf37b6e205759749c07a3f1b9678850adfc335b"
       }
     },
     {
@@ -395,10 +500,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
-        "fetchedAt": "2026-12-14T07:50:26.974Z",
+        "fetchedAt": "2026-12-15T10:03:09.916Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8ec705853f65408b0337cb8f798318a6fdb16f6f30fbbe9628f3aa5fb5325c0b"
+        "rawSha256": "cf9c4ae1e924457a3bf02482a7008c618c5d27f8e3607bf156a9ea1698857349"
       }
     },
     {
@@ -416,10 +521,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-14T07:50:31.639Z",
+        "fetchedAt": "2026-12-15T10:03:27.931Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "be370e8e2cabaa8e97654f0f98ca37a2f9493da1772fc97f6d7d13bd45cc6e81"
+        "rawSha256": "35c7d3bb26efade70df24ae73c042c93a67167fcacf593a6af847e6534acd110"
       }
     },
     {
@@ -437,10 +542,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-14T07:50:30.196Z",
+        "fetchedAt": "2026-12-15T10:03:26.721Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "527f999e29a25df39efe9dc15ac40c953c829859d0c316f8cbe3b772a6deaca4"
+        "rawSha256": "0d1fef8db755579e3be006ebfbcd39767756ca67c239d57c7b561d943732b918"
       }
     },
     {
@@ -479,10 +584,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/lula-nao-recebera-dinheiro-da-venda-de-triplex-que-dizia-nao-ser-dele-reembolso-e-por-outro-imovel/",
-        "fetchedAt": "2026-12-14T07:50:34.653Z",
+        "fetchedAt": "2026-12-15T10:03:30.707Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "b0676f3b08d2616d586b8a76737fbdee98469041919e630294c051acfa4b7d90"
+        "rawSha256": "523a8c2dc90718c50b58561272e1a6d67bc1022b1b3239408811b9e0cd38c880"
       }
     },
     {
@@ -500,10 +605,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/imigrantes-a-procura-emprego-sao-paulo-enganoso/",
-        "fetchedAt": "2026-12-14T07:50:33.071Z",
+        "fetchedAt": "2026-12-15T10:03:29.367Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "4e21bba097a4ce2df05ba844be892627502ac7fb66683df744996734f6d94ba5"
+        "rawSha256": "bcfc71c72a88b51244efadd3668805d10d635ee972f561ac7632916e2fac7258"
       }
     },
     {
@@ -521,10 +626,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-14T07:50:28.604Z",
+        "fetchedAt": "2026-12-15T10:03:25.440Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "bafbc9de4ac536990d242820b6c3692ea4b0291d82a855581804a42f5623d54a"
+        "rawSha256": "212580befa64d2cb495137ee99de993fb925b284603d82bfc6a64e7b7b3fcb9e"
       }
     },
     {
@@ -584,10 +689,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-governo-lula-insetos-carne-plano-clima/",
-        "fetchedAt": "2026-12-14T07:50:35.163Z",
+        "fetchedAt": "2026-12-15T10:03:30.840Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c005c6c4b81c5cdf1d710368be757100502babbc1401444a4557e48a776f5c5d"
+        "rawSha256": "7fd4ab2487b8c2a85c689922193c200106a54030aa25873abd19091a6fdc12b4"
       }
     },
     {
