@@ -1,7 +1,70 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:03:33.115Z",
+  "generatedAt": "2026-12-16T05:55:49.167Z",
   "reviews": [
+    {
+      "id": "118f9d7278b95f7f",
+      "checkerId": "estadao-verifica",
+      "claimText": "Filmagem exibe Lula dizendo que PT \"quebrou o país\" e defendendo o corte de benefícios sociais",
+      "claimant": "Redes Sociais",
+      "claimDate": "2026-12-15",
+      "reviewDate": "2026-12-15",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/",
+      "headline": "Vídeo em que Lula diz que Estados estão ‘quebrados’ é de 2016",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-lula-estados-quebrados-2016/",
+        "fetchedAt": "2026-12-16T05:55:26.893Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "c3f2bf3d659ea97d38c87c2f5469fe40b42b477388e828504217a8ab50f1159a"
+      }
+    },
+    {
+      "id": "33e5893ae6a7102a",
+      "checkerId": "estadao-verifica",
+      "claimText": "Mensagem de polícias alerta que 50 mil presos serão liberados na 'saidinha' até o fim do ano",
+      "claimant": "Redes Sociais",
+      "claimDate": "2026-12-15",
+      "reviewDate": "2026-12-15",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/falso-mensagem-alerta-saidinha-presos/",
+      "headline": "Mensagem com alerta policial sobre ‘saidinha’ de presos no fim de ano é falsa",
+      "textualRating": "Falso",
+      "verdict": "false",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-mensagem-alerta-saidinha-presos/",
+        "fetchedAt": "2026-12-16T05:55:27.986Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "34bd92eb6d38a9a66903da35131452fa60beac8ed96621f0e511128f1c79a68c"
+      }
+    },
+    {
+      "id": "d87e5e14143d30f8",
+      "checkerId": "estadao-verifica",
+      "claimText": "Futuro ministro da Fazenda defende aumentar idade da aposentadoria para 67 anos e governo Lula já debate alteração",
+      "claimant": "Boatos de redes sociais",
+      "claimDate": "2026-12-15",
+      "reviewDate": "2026-12-15",
+      "reviewUrl": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso/",
+      "headline": "Governo Lula não debate aumentar idade mínima da aposentadoria para 67 anos no próximo mandato",
+      "textualRating": "Enganoso",
+      "verdict": "out_of_context",
+      "ratingMapVersion": 3,
+      "archivedUrl": null,
+      "provenance": {
+        "sourceUrl": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso/",
+        "fetchedAt": "2026-12-16T05:55:24.841Z",
+        "method": "claimreview",
+        "parserVersion": "claimreview@1",
+        "rawSha256": "166f8ad073ad744c2b11bc3e2852d1e26bdd5bc148e313156aecc866992d8f86"
+      }
+    },
     {
       "id": "2e49dc0eb4547168",
       "checkerId": "estadao-verifica",
@@ -17,10 +80,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/moacir-se-passa-por-lula-foto-recente-mostra-pessoa-usando-mascara-falso/",
-        "fetchedAt": "2026-12-15T10:03:16.167Z",
+        "fetchedAt": "2026-12-16T05:55:37.197Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "91ffa4d3f142a62b3ede7ec1023652a6f3feeaeb9afdfbec12edea469973606e"
+        "rawSha256": "18752b8b42a1454f33919352f9f69ae59597395a38f31898bd896f3075555cef"
       }
     },
     {
@@ -38,10 +101,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/praia-com-baixo-movimento-nao-significa-que-turistas-estejam-abandonando-nordeste/",
-        "fetchedAt": "2026-12-15T10:03:15.218Z",
+        "fetchedAt": "2026-12-16T05:55:36.241Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "c20706d82c69a8cb8c43148d0c8e8a0047b7ec3025e31e5383b98b2b6bc5cfee"
+        "rawSha256": "3930bc303d497750814d95c67e39719c251d5a1bff73212af1145da991fb408f"
       }
     },
     {
@@ -59,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/manifestacao-paulista-contra-tarcisio-enganoso/",
-        "fetchedAt": "2026-12-15T10:03:07.568Z",
+        "fetchedAt": "2026-12-16T05:55:28.846Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "13629b633a3bd3ae4cc5c27206af27f4ce37feff8f03583ccdb5346c440e57fd"
+        "rawSha256": "e2ef791f621cdcb9d5e4f2c800b653f05938698a89540dab38bffbc9d05c84dc"
       }
     },
     {
@@ -80,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nikolas-ferreira-nao-fez-postagem-contra-cla-bolsonarista-publicacao-antiga-foi-editada-com-ia/",
-        "fetchedAt": "2026-12-15T10:03:12.621Z",
+        "fetchedAt": "2026-12-16T05:55:34.344Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "fba9572f0514bd6d8f999100b3d48e7aca8c25139353ad5fe2cddd7a4d54413c"
+        "rawSha256": "43e8e39c6f62cb44c311c533ab0c6d3a915c2388ec365babdd0994598172bc20"
       }
     },
     {
@@ -101,10 +164,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-prova-transferencia-votos-nulos-brancos-lula/",
-        "fetchedAt": "2026-12-15T10:03:14.996Z",
+        "fetchedAt": "2026-12-16T05:55:35.244Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a50183eb20209874e369da828d25fcccb7b7dd2db37bb3d71dcb46e3cd0ff6d0"
+        "rawSha256": "4c1cd33dc2c1c506e09b04262cdad59ee427039409323ca7bac865798937d63c"
       }
     },
     {
@@ -185,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-lula-milei-cupula-mercosul-gerada-ia/",
-        "fetchedAt": "2026-12-15T10:03:19.612Z",
+        "fetchedAt": "2026-12-16T05:55:40.453Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "dc2467b62c1f0ff34bcbef6275a28aa6bc993c5b9131b3d8f5096b648c70fd94"
+        "rawSha256": "57d3d96404e150186ddd1506547e0df039514181857997353b8aca4e3dca0ba0"
       }
     },
     {
@@ -332,10 +395,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-enganono-racionamento-estiagem-sergipe-governo-federal/",
-        "fetchedAt": "2026-12-15T10:03:18.334Z",
+        "fetchedAt": "2026-12-16T05:55:39.141Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "48c097d54642c3d76db2d6e18e2993b641c9a5621937cff00c342bfbf4a0ef62"
+        "rawSha256": "f16c32ff52f3065c58bd34e8bf78c8a62ea49e55acbd481672b9419ceabc48ff"
       }
     },
     {
@@ -353,10 +416,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-lula-split-payment-confiscar-compra/",
-        "fetchedAt": "2026-12-15T10:03:20.813Z",
+        "fetchedAt": "2026-12-16T05:55:41.486Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a63278926a0475152dc082241afd381b3da261390ad29a9cd24b030d9a79632c"
+        "rawSha256": "0aee7abb09020bd94e4d69f6c268d4082f61825f7b7a76a2e60df92fe14f3f79"
       }
     },
     {
@@ -395,10 +458,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-bolsonaro-deixando-hospital-fora-de-contexto/",
-        "fetchedAt": "2026-12-15T10:03:12.490Z",
+        "fetchedAt": "2026-12-16T05:55:34.059Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "90e836585f53a2494f093866817968cf88944a1cf71a3ac4f201f60b52e2c59f"
+        "rawSha256": "daceb26efbd14197ee05c5f46427de284365f3690d75b393e3664c062b86bd11"
       }
     },
     {
@@ -479,10 +542,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/brasil-exige-auditoria-internacional-eleicoes-enganoso/",
-        "fetchedAt": "2026-12-15T10:03:23.741Z",
+        "fetchedAt": "2026-12-16T05:55:44.435Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "05ee0a96e9522082154f76ca9bf37b6e205759749c07a3f1b9678850adfc335b"
+        "rawSha256": "8d8a4c3e309a113574098d24217e645d2b8f31ffed742dd2ff777219cede9b11"
       }
     },
     {
@@ -500,10 +563,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/eleicoes-direita-espanha-expulsa-invasores-ceuta/",
-        "fetchedAt": "2026-12-15T10:03:09.916Z",
+        "fetchedAt": "2026-12-16T05:55:31.338Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "cf9c4ae1e924457a3bf02482a7008c618c5d27f8e3607bf156a9ea1698857349"
+        "rawSha256": "82d9982137e8e8df131feb6ccc7a4698d3e1aa17620e49540011dd4e0d483e22"
       }
     },
     {
@@ -521,10 +584,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-video-mesaria-forja-fraude-eleitor-faltar-eleicoes/",
-        "fetchedAt": "2026-12-15T10:03:27.931Z",
+        "fetchedAt": "2026-12-16T05:55:49.156Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "35c7d3bb26efade70df24ae73c042c93a67167fcacf593a6af847e6534acd110"
+        "rawSha256": "bc228ab71cb2984a9090519148002ced4888d3e3fae7acabd648496fe393982e"
       }
     },
     {
@@ -542,10 +605,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/nao-e-verdade-que-brasil-teve-piora-no-ranking-de-desenvolvimento-humano-da-onu/",
-        "fetchedAt": "2026-12-15T10:03:26.721Z",
+        "fetchedAt": "2026-12-16T05:55:47.616Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "0d1fef8db755579e3be006ebfbcd39767756ca67c239d57c7b561d943732b918"
+        "rawSha256": "4276aa6b5060cbd85e282564407ace6bcf2ee683b2f6b0b6a533bdd27c62abff"
       }
     },
     {
@@ -626,10 +689,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/post-inventa-governo-lula-fechando-pocos-artesianos-construidos-bolsonaro/",
-        "fetchedAt": "2026-12-15T10:03:25.440Z",
+        "fetchedAt": "2026-12-16T05:55:46.195Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "212580befa64d2cb495137ee99de993fb925b284603d82bfc6a64e7b7b3fcb9e"
+        "rawSha256": "91ea24237a96c9608b84eb9a247fb6a7a31535023af8dbdf58ef2c961ecc57a1"
       }
     },
     {
