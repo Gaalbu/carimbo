@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:03:34.196Z",
+  "generatedAt": "2027-01-02T13:38:08.628Z",
   "reviews": [
     {
       "id": "ad69937100ee2adc",
@@ -122,10 +122,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-flavio-bolsonaro-chega-sao-paulo-enganoso/",
-        "fetchedAt": "2027-01-02T06:03:01.888Z",
+        "fetchedAt": "2027-01-02T13:37:48.566Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "5f3a8f905185d120d3e6f4c43bcad2d649e60658b229cfc908ff7f1f94f288dd"
+        "rawSha256": "6bc980e2f35f02ca7b480f7c7cf471db8cafb17437943ecd1b979498645ab18a"
       }
     },
     {
@@ -143,10 +143,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/big-techs-recolhiam-impostos-brasil-antes-cide-digital/",
-        "fetchedAt": "2027-01-02T06:02:56.738Z",
+        "fetchedAt": "2027-01-02T13:37:44.675Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "cc99d193ba176f1de23db4b021b778eaa5b85dd110a70c03dbbf56fb7cab6a20"
+        "rawSha256": "2b40d4c2a603c9a0d04e4bc3c8afc0a947f7d93b1bf4b8e5a186127b6b7d6d9f"
       }
     },
     {
@@ -227,10 +227,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/emissao-passaporte-govbr-controle-governo-ferias/",
-        "fetchedAt": "2027-01-02T06:03:00.316Z",
+        "fetchedAt": "2027-01-02T13:37:47.377Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "d37f83e35ad53390d519b31aadccde73ceb69c68b5943130eb01a10c8e601384"
+        "rawSha256": "10b70c3a85dbc8e4fd571c826ab552f7b9493600e36fdc3eacdd89d02143344a"
       }
     },
     {
@@ -248,10 +248,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/enganoso-trump-fugiu-jantar-mar-a-lago/",
-        "fetchedAt": "2027-01-02T06:02:58.402Z",
+        "fetchedAt": "2027-01-02T13:37:45.933Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "9e9596766b6c961d8eb602b91c79e3e6fc4904163a36c3e7f2453b3e7fbe84c5"
+        "rawSha256": "f5b37b0b025ddd589c54adf31461fc4151255f33df4defe8300cbd6417c1f8e4"
       }
     },
     {
@@ -290,10 +290,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/compra-eletrodomesticos-moveis-nao-cancela-bolsa-familia/",
-        "fetchedAt": "2027-01-02T06:03:02.406Z",
+        "fetchedAt": "2027-01-02T13:37:50.012Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "e79a7d750a3eb454b6486c100ba6270db87ffac7fe979e2debc20d20d5c2fe94"
+        "rawSha256": "d8c69e7c23fdf654edb22afb760dfb402a354bb1e132b4d221d80002612ad99f"
       }
     },
     {
@@ -353,10 +353,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/janja-excluida-foto-g20-enganoso/",
-        "fetchedAt": "2027-01-02T06:03:04.338Z",
+        "fetchedAt": "2027-01-02T13:37:51.667Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "39a888da417ba4c9169d2748c0e973e9367365a49882141efc1e2ceae189ba05"
+        "rawSha256": "ae36f236f17eca90ee714931ca5d6aecc5856dc955b5c114c144924c4f30ede0"
       }
     },
     {
@@ -374,10 +374,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/aumento-de-ate-100-ipva-governo-do-amor-enganoso/",
-        "fetchedAt": "2027-01-02T06:03:08.911Z",
+        "fetchedAt": "2027-01-02T13:37:55.406Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "da5b7c2ddfd7edaa85c3e54e5d23f221f1462ef0bcfd6ca7465a710bfb4730ad"
+        "rawSha256": "c3823e90e2a27d7b5276f892f99f5fd2f53623c5f08215feacccfe818d662511"
       }
     },
     {
@@ -395,10 +395,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/trump-nao-deu-indireta-a-lula-ao-dizer-que-havia-em-evento-do-g20-pessoas-que-nao-respeitava/",
-        "fetchedAt": "2027-01-02T06:03:05.774Z",
+        "fetchedAt": "2027-01-02T13:37:52.020Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "ee431f306ae21e06617fc72ab17e18d0c72c7d2e8415f633a0106e08b589803b"
+        "rawSha256": "730ffcd98567e754cf2d5a3fc8343e18b56c209c32294824acfb629ced54d3d3"
       }
     },
     {
@@ -416,10 +416,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/video-em-que-homem-bate-em-pessoa-vestida-de-burca-foi-publicado-em-perfil-de-humor-iraquiano/",
-        "fetchedAt": "2027-01-02T06:03:07.331Z",
+        "fetchedAt": "2027-01-02T13:37:54.023Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8b92a5286bb44723daf67385b2f1bf203f2f731f9e170b1b0482adea14426f5e"
+        "rawSha256": "abcddb9679aa7e8cd16b10f7a4f6b4897b9f0b34507bf68718d731cc9286171a"
       }
     },
     {
@@ -479,10 +479,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/cnpj-tecnico-todos-autonomos-enganoso/",
-        "fetchedAt": "2027-01-02T06:03:19.399Z",
+        "fetchedAt": "2027-01-02T13:38:03.001Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "8332026dc13a717ed2e4b6b6605eeb0e7dc44a16fbb74b37a9e1498ab228393c"
+        "rawSha256": "eec3d7c8f34aa88fd8fe9cac72da1b38a487093e7861d23f370cac78821f73f6"
       }
     },
     {
@@ -521,10 +521,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/foto-viagem-barroso-roraima-nao-eua/",
-        "fetchedAt": "2027-01-02T06:03:12.341Z",
+        "fetchedAt": "2027-01-02T13:37:56.644Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "3b53510b5568087dacaff965eaa28cdbe9d21d9a728f77dbd867c1e00dca5daa"
+        "rawSha256": "441f30bcc6e4605b9462a5aaaaa2af2ead9189454ed1234bce3f21e6a61e8b20"
       }
     },
     {
@@ -542,10 +542,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/pausa-fluxo-agua-ramal-apodi-eleicoes/",
-        "fetchedAt": "2027-01-02T06:03:22.180Z",
+        "fetchedAt": "2027-01-02T13:38:05.013Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a02abe690686ee17f9f0a3f9cdd1a3a223d62267fca15751e1586793b9236d5b"
+        "rawSha256": "bad1f145c7f127eb61c7e880d1a83a700dc984fa653a9145c174a8be954eabb0"
       }
     },
     {
@@ -563,10 +563,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-trump-convidou-lula-resort-cupula-g20/",
-        "fetchedAt": "2027-01-02T06:03:10.794Z",
+        "fetchedAt": "2027-01-02T13:37:55.641Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "3e0038774bba3d66c6c17a043872394cdaa6427abfc37a9a5c0af8b81384550a"
+        "rawSha256": "f67e455117c3ae1cd4716b0958ec9da00b0ca83b594002c85806281e6f06b57b"
       }
     },
     {
@@ -584,10 +584,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/esta-proibido-expor-criancas-nas-redes-sociais-enganoso/",
-        "fetchedAt": "2027-01-02T06:03:17.956Z",
+        "fetchedAt": "2027-01-02T13:38:02.757Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "0d270c4725a6a25f037e784a1f4ae1e023af0475b74843368513d88f81f2cdf9"
+        "rawSha256": "203e0b22366e55569d37b3f85c3fd7be3af4c10cb3b506a645cc03cdaadf0436"
       }
     },
     {
@@ -668,10 +668,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/postagens-usam-imagens-antigas-de-protestos-em-cuba-para-ilustrar-crise-atual/",
-        "fetchedAt": "2027-01-02T06:03:20.711Z",
+        "fetchedAt": "2027-01-02T13:38:04.087Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "4f2a78cbb1eb644d19f39fca6ae65564d82296fe7590461148417a8001f40830"
+        "rawSha256": "4a06cbc2e0c87927990cfd33797f918d898af9ad16f44f5d41d3da11d096f9a0"
       }
     },
     {
@@ -689,10 +689,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-trump-presentao-brasileiros-reveillon/",
-        "fetchedAt": "2027-01-02T06:03:12.967Z",
+        "fetchedAt": "2027-01-02T13:37:57.608Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "6fb77a120694783429127c937e961d033a9ed7f85b4a0f17f99b158d6f97e08a"
+        "rawSha256": "a633b8c62d326debb1d60b12201a28ab9440b43b8df9ff0acd835bd2e5e1b7d4"
       }
     },
     {
@@ -752,10 +752,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/falso-mensagem-alerta-saidinha-presos/",
-        "fetchedAt": "2027-01-02T06:03:14.898Z",
+        "fetchedAt": "2027-01-02T13:37:59.942Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "a1b1347be298daee84797dc7dcf717ef758fa240f4d20436fd741a2429bacad8"
+        "rawSha256": "bdb24519b29dbd6147b52b349d315d9a099f982b49568399744c69cfc2226fdf"
       }
     },
     {
@@ -794,10 +794,10 @@
       "archivedUrl": null,
       "provenance": {
         "sourceUrl": "https://www.estadao.com.br/estadao-verifica/governo-lula-aumentar-idade-aposentadoria-67-anos-enganoso/",
-        "fetchedAt": "2027-01-02T06:03:32.656Z",
+        "fetchedAt": "2027-01-02T13:38:07.247Z",
         "method": "claimreview",
         "parserVersion": "claimreview@1",
-        "rawSha256": "6c2d58b13acbc8fab3dfb77cd1fe0fa21dbbba5761859a899fb34aa0927498ed"
+        "rawSha256": "c3d156a3e9c73051f91066fccc8d2ad3d8b8c48635d28a5a35f8cd39dd91d888"
       }
     },
     {
